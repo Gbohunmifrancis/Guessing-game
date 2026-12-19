@@ -132,7 +132,7 @@
       },
       function () {
         dock.dataset.state = "idle";
-        setStatus("Music needs an internet connection. The game works without it.");
+        setStatus("Music couldn't load here. It needs internet and YouTube; the game works without it.");
         render();
       }
     );
