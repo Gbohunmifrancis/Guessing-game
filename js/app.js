@@ -28,7 +28,6 @@
     letter: LETTERS.indexOf(saved.letter) >= 0 ? saved.letter : "C",
     length: saved.length === 20 ? 20 : 10,
     pictures: saved.pictures !== false,
-    music: saved.music !== false,
     usage: saved.usage || {},
     questions: [],
     index: 0,
@@ -61,7 +60,6 @@
           letter: state.letter,
           length: state.length,
           pictures: state.pictures,
-          music: state.music,
           usage: state.usage
         })
       );
@@ -138,7 +136,7 @@
 
     var target = focusSelector && screenEl.querySelector(focusSelector);
     if (target) target.focus({ preventScroll: true });
-    if (state.screen !== "setup") screenEl.scrollTop = 0;
+    if (state.screen !== "setup") window.scrollTo(0, 0);
     // Once the answer is showing, keep the scoring buttons and Confirm on screen.
     if (state.screen === "question" && state.revealed) {
       var confirmBtn = document.getElementById("btn-confirm");
@@ -267,11 +265,6 @@
       ),
       toggle("toggle-pictures", "Picture rounds", "Guess what the picture shows", state.pictures, function (on) {
         state.pictures = on;
-        save();
-      }),
-      toggle("toggle-music", "Asake music", "Plays from YouTube after you tap play", state.music, function (on) {
-        state.music = on;
-        window.LT_Music.setEnabled(on);
         save();
       })
     );
@@ -884,7 +877,6 @@
 
   // ---------- go ----------
 
-  window.LT_Music.init(document.getElementById("music-dock"), { enabled: state.music });
   render();
 
   // Small hook for automated play-through tests.

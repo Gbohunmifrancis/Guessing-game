@@ -35,16 +35,16 @@ const appState = (page) => page.evaluate(() => {
   return { screen: s.screen, index: s.index, total: s.questions.length, letter: s.letter, answer: q && q.answer, qLetter: q && q.letter, ids: s.questions.map((x) => x.id), scores: s.players.map((p) => [p.name, p.score]) };
 });
 
-// Element boxes must not overlap the music dock.
-async function clearOfDock(page, selector) {
+// A control can be scrolled into view without the sticky top bar covering it.
+async function reachable(page, selector) {
   return page.evaluate((sel) => {
-    const dock = document.getElementById("music-dock");
-    if (dock.hidden) return true;
-    const d = dock.getBoundingClientRect();
+    const bar = document.getElementById("topbar");
     return Array.from(document.querySelectorAll(sel)).every((el) => {
+      el.scrollIntoView({ block: "nearest" });
       const r = el.getBoundingClientRect();
       if (!r.width) return true;
-      return r.bottom <= d.top + 0.5 || r.top >= d.bottom;
+      const top = bar.hidden ? 0 : bar.getBoundingClientRect().bottom;
+      return r.top >= top - 0.5 && r.bottom <= window.innerHeight + 0.5;
     });
   }, selector);
 }
@@ -65,7 +65,7 @@ async function playQuestion(page, award) {
   check(await page.locator("#btn-confirm").isDisabled(), "Confirm disabled until a pick");
   if (award === "nobody") await page.click(".pick-btn--nobody");
   else await page.click(`.pick-btn[data-player] >> text=${award}`);
-  check(await clearOfDock(page, "#btn-confirm, .pick-btn"), "scoring controls clear of the music dock");
+  check(await reachable(page, "#btn-confirm, .pick-btn"), "scoring controls reachable");
   await page.click("#btn-confirm");
 }
 
@@ -102,7 +102,7 @@ async function run(viewport, label) {
   await page.click('.letter-btn[data-letter="C"]');
   check((await page.getAttribute('.letter-btn[data-letter="C"]', "aria-pressed")) === "true", "letter C selected");
   await shot(page, `${label}-1-setup`);
-  check(await clearOfDock(page, "#btn-start"), "Start button clear of the music dock");
+  check(await reachable(page, "#btn-start"), "Start button reachable");
   await page.click("#btn-start");
 
   // ----- game one: 10 questions on C -----
@@ -148,7 +148,7 @@ async function run(viewport, label) {
   check(/tie/i.test(title) && sub.includes("Ada") && sub.includes("Bolu"), `tie named: "${title}" / "${sub}"`);
   const ranks = await page.locator(".final .score-rank").allInnerTexts();
   check(ranks.join(",") === "1,1,3", `tied players share a rank (${ranks})`);
-  check(await clearOfDock(page, ".final-actions .btn"), "final buttons clear of the music dock");
+  check(await reachable(page, ".final-actions .btn"), "final buttons reachable");
   await shot(page, `${label}-4-final`);
 
   // ----- play again: same letter, fresh questions, scores reset -----
@@ -205,107 +205,13 @@ async function run(viewport, label) {
   await page.reload();
   check((await page.locator(".player-row").count()) === 3, "players remembered after reload");
 
-  // ----- music switch hides the dock -----
-  await page.click('label[for="toggle-music"], #toggle-music + .switch-track');
-  check(await page.locator("#music-dock").isHidden(), "music switch hides the player");
-  await page.click('label[for="toggle-music"], #toggle-music + .switch-track');
-  check(await page.locator("#music-dock").isVisible(), "music switch shows the player again");
-  check((await page.locator(".dock-start").count()) === 1, "Play Asake button still there after toggling");
-
   check(errors.length === 0, "no console errors: " + errors.join(" | "));
   await browser.close();
 }
 
 
-// The music player, against a stand-in for the YouTube IFrame API so it can be
-// checked offline. The stand-in refuses to embed the second video, as YouTube
-// does for some uploads, to check that the player skips it.
-const FAKE_YT = `
-  window.__yt = { created: 0, volume: null, loaded: [], playing: false };
-  window.YT = {
-    PlayerState: { ENDED: 0, PLAYING: 1, PAUSED: 2 },
-    Player: function (el, opts) {
-      __yt.created++;
-      var frame = document.createElement("iframe");
-      frame.id = "yt-player";
-      el.replaceWith(frame);
-      var self = this, ev = opts.events;
-      function load(id) {
-        __yt.loaded.push(id);
-        setTimeout(function () {
-          if (id === "_u4_iWCvZ5c") return ev.onError({ data: 150 });
-          __yt.playing = true;
-          ev.onStateChange({ data: 1 });
-        }, 20);
-      }
-      this.setVolume = function (v) { __yt.volume = v; };
-      this.mute = function () { __yt.muted = true; };
-      this.unMute = function () { __yt.muted = false; };
-      this.playVideo = function () { __yt.playing = true; ev.onStateChange({ data: 1 }); };
-      this.pauseVideo = function () { __yt.playing = false; ev.onStateChange({ data: 2 }); };
-      this.loadVideoById = load;
-      this.destroy = function () { frame.remove(); };
-      this.end = function () { ev.onStateChange({ data: 0 }); };
-      window.__player = this;
-      setTimeout(function () { ev.onReady({ target: self }); load(opts.videoId); }, 10);
-    }
-  };
-  window.onYouTubeIframeAPIReady && window.onYouTubeIframeAPIReady();
-`;
-
-async function music(viewport) {
-  console.log("\nmusic player (stand-in YouTube API)");
-  const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport });
-  let apiRequests = 0;
-  await page.route("https://www.youtube.com/iframe_api", (route) => {
-    apiRequests++;
-    route.fulfill({ contentType: "text/javascript", body: FAKE_YT });
-  });
-  await page.goto(URL);
-  await page.waitForTimeout(300);
-  check(apiRequests === 0, "nothing loads from YouTube before a tap");
-  await setupPlayers(page, ["Ada", "Bola"]);
-  await page.click(".dock-start");
-  await page.waitForFunction(() => window.__yt && window.__yt.playing);
-  let yt = await page.evaluate(() => window.__yt);
-  check(yt.volume >= 25 && yt.volume <= 35, `volume set to ${yt.volume}`);
-  check((await page.locator(".dock-play").getAttribute("aria-label")) === "Pause music", "play button shows pause while playing");
-  // Next skips the video that refuses to embed.
-  await page.click(".dock-next");
-  await page.waitForFunction(() => window.__yt.loaded.length >= 3);
-  yt = await page.evaluate(() => window.__yt);
-  check(yt.loaded.slice(-2).join() === "_u4_iWCvZ5c,MefXQvGTYtE", "unembeddable video skipped: " + yt.loaded);
-  check((await page.locator(".dock-track").innerText()).includes("PBUY"), "track title follows the skip");
-  // A finished track moves to the next one.
-  await page.evaluate(() => window.__player.end());
-  await page.waitForFunction(() => window.__yt.loaded.length >= 4);
-  check((await page.locator(".dock-track").innerText()).includes("Remember"), "next track plays when one ends");
-  // Mute and pause.
-  await page.click(".dock-mute");
-  check((await page.evaluate(() => window.__yt.muted)) === true, "mute works");
-  await page.click(".dock-play");
-  check((await page.evaluate(() => window.__yt.playing)) === false, "pause works");
-  await page.click(".dock-play");
-  // The player survives every screen change.
-  await page.click("#btn-start");
-  await page.click("#btn-reveal");
-  await page.click(".pick-btn--nobody");
-  await page.click("#btn-confirm");
-  await page.click("#btn-next");
-  check((await page.evaluate(() => window.__yt.created)) === 1 && (await page.locator("#yt-player").count()) === 1, "same player keeps going across screens");
-  // Collapse keeps the video visible but smaller, and controls stay clear.
-  const big = await page.locator(".dock-video").boundingBox();
-  await page.click(".dock-collapse");
-  await page.waitForTimeout(250);
-  const small = await page.locator(".dock-video").boundingBox();
-  check(small.width < big.width && small.width > 0, "collapse shrinks the video");
-  check(await clearOfDock(page, "#btn-reveal, .topbar .chip-btn"), "game controls clear of the dock");
-  await browser.close();
-}
 
 (async () => {
-  await music({ width: 1280, height: 800 });
   await run({ width: 1440, height: 900 }, "desktop");
   await run({ width: 390, height: 844 }, "phone");
   console.log(`\n${passes} checks passed, ${failures} failed`);
