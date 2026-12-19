@@ -16,7 +16,7 @@ function loadBank() {
   const sandbox = {};
   sandbox.window = sandbox;
   vm.createContext(sandbox);
-  for (const f of ["js/bank.js", "data/questions-a-f.js", "data/questions-g-l.js", "data/questions-m-r.js", "data/questions-s-z.js", "data/pictures.js"]) {
+  for (const f of ["js/bank.js", "data/questions-a-f.js", "data/questions-g-l.js", "data/questions-m-r.js", "data/questions-s-z.js", "data/global-a-f.js", "data/global-g-l.js", "data/global-m-r.js", "data/global-s-z.js", "data/pictures.js"]) {
     vm.runInContext(fs.readFileSync(path.join(ROOT, f), "utf8"), sandbox, { filename: f });
   }
   return { bank: sandbox.LT_BANK, pictures: sandbox.LT_PICTURES };

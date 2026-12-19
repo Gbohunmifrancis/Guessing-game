@@ -7,7 +7,7 @@
 
   // Categories that are about Nigeria or Africa. Everything else is universal.
   var REGIONAL = { Nigeria: 1, Nollywood: 1, Afrobeats: 1, Africa: 1 };
-  var REGIONAL_SHARE = 0.35; // aim for roughly a third Nigeria/Africa per game
+  var REGIONAL_SHARE = 0.2; // about a fifth Nigeria/Africa per game, the rest global
   var PICTURE_SHARE = 0.2; // 2 picture rounds in 10, 4 in 20
   var TIER_ORDER = ["warm-up", "medium", "tricky"];
 
@@ -77,8 +77,8 @@
     );
 
     var targets = {
-      "warm-up": Math.round(textCount * 0.4),
-      tricky: Math.round(textCount * 0.25)
+      "warm-up": Math.round(textCount * 0.2),
+      tricky: Math.round(textCount * 0.4)
     };
     targets.medium = textCount - targets["warm-up"] - targets.tricky;
 
@@ -121,7 +121,9 @@
         var second = peek(wantRegional ? universal : regional);
         var q = first;
         if (!q || (second && (usage[second.id] || 0) < (usage[q.id] || 0))) q = second;
-        if (!q) break;
+        // Rather than repeat last game's question, leave the slot for the
+        // top-up below, which takes an unplayed question from any tier.
+        if (!q || (lastGame > 0 && usage[q.id] === lastGame)) break;
         (q === first ? (wantRegional ? regional : universal) : wantRegional ? universal : regional).shift();
         take(q);
       }

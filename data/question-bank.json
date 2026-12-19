@@ -216,6 +216,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "A-25",
+    "letter": "A",
+    "question": "Which noble gas makes up almost 1% of Earth's atmosphere, far more than all the other noble gases combined?",
+    "answer": "Argon",
+    "funFact": "Its name comes from the Greek 'argos', meaning lazy or idle, because it barely reacts with anything. It was discovered in 1894 by Lord Rayleigh and William Ramsay.",
+    "category": "Science",
+    "difficulty": "medium"
+  },
+  {
+    "id": "A-26",
+    "letter": "A",
+    "question": "Which Pyrenean microstate between France and Spain has two co-princes as its joint heads of state?",
+    "answer": "Andorra",
+    "funFact": "The two co-princes are the President of France and the Bishop of Urgell in Spain. Its only official language is Catalan.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "A-27",
+    "letter": "A",
+    "question": "Which Leo Tolstoy novel opens with the line 'Happy families are all alike; every unhappy family is unhappy in its own way'?",
+    "answer": "Anna Karenina",
+    "funFact": "Jared Diamond borrowed that line for his 'Anna Karenina principle' in 'Guns, Germs, and Steel', arguing that success needs many things to go right at once.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "A-28",
+    "letter": "A",
+    "question": "Which Macedonian king built an empire stretching from Greece to north-western India by the time of his death in 323 BC?",
+    "answer": "Alexander the Great",
+    "funFact": "He founded many cities named after himself, and even one, Bucephala, named after his favourite horse, Bucephalus.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "A-29",
+    "letter": "A",
+    "question": "Which vast 12th-century temple complex in Cambodia, first Hindu and later Buddhist, is the largest religious monument in the world?",
+    "answer": "Angkor Wat",
+    "funFact": "It appears on Cambodia's national flag, one of very few national flags to show a building.",
+    "category": "Landmarks",
+    "difficulty": "medium"
+  },
+  {
+    "id": "A-30",
+    "letter": "A",
+    "question": "What is the nearest large spiral galaxy to the Milky Way, visible to the naked eye on a dark night?",
+    "answer": "Andromeda",
+    "funFact": "The light you see from it set off about 2.5 million years ago, long before modern humans existed.",
+    "category": "Space",
+    "difficulty": "medium"
+  },
+  {
+    "id": "A-31",
+    "letter": "A",
+    "question": "In Greek myth, which hunter was turned into a stag and torn apart by his own hounds after he saw the goddess Artemis bathing?",
+    "answer": "Actaeon",
+    "funFact": "The story was a favourite of Renaissance painters: Titian painted both 'Diana and Actaeon' and 'The Death of Actaeon', using the goddess's Roman name.",
+    "category": "Mythology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "A-32",
+    "letter": "A",
+    "question": "What is the medical term for a complete loss of the sense of smell?",
+    "answer": "Anosmia",
+    "funFact": "It became widely known as an early symptom of COVID-19. Losing smell also dulls taste, because much of what we call flavour is really aroma.",
+    "category": "Health",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "A-33",
+    "letter": "A",
+    "question": "Which 9th-century Persian scholar, working in Baghdad, gave his name to the word 'algorithm'?",
+    "answer": "Al-Khwarizmi",
+    "funFact": "The title of his book on solving equations contained the word 'al-jabr', which gave us the word 'algebra'.",
+    "category": "Mathematics",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "A-34",
+    "letter": "A",
+    "question": "Which US research network, first linked up in 1969, was the forerunner of the internet?",
+    "answer": "ARPANET",
+    "funFact": "Its first message, sent from UCLA to the Stanford Research Institute, was meant to be 'LOGIN', but the system crashed after just 'LO'.",
+    "category": "Technology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "A-35",
+    "letter": "A",
+    "question": "Which Italian tempo marking means 'at a walking pace'?",
+    "answer": "Andante",
+    "funFact": "It comes from the Italian verb 'andare', to go, and sits between adagio and moderato in speed.",
+    "category": "Music",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "A-36",
+    "letter": "A",
+    "question": "What name is given to buying and selling the same asset in different markets at the same time to profit from a price difference?",
+    "answer": "Arbitrage",
+    "funFact": "In theory pure arbitrage carries no risk, which is why trading firms race to spot such price gaps within fractions of a second.",
+    "category": "Business",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-A-01",
     "letter": "A",
     "picture": "🥑",
@@ -461,6 +569,114 @@
     "answer": "Bluetooth",
     "funFact": "The Bluetooth logo combines the Viking runes for King Harald Bluetooth's initials, H and B.",
     "category": "Technology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "B-23",
+    "letter": "B",
+    "question": "Which Himalayan kingdom officially measures national progress by 'Gross National Happiness'?",
+    "answer": "Bhutan",
+    "funFact": "It is one of the few carbon-negative countries in the world, absorbing more carbon dioxide than it emits thanks to forests that cover most of its land.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "B-24",
+    "letter": "B",
+    "question": "Which 1932 Aldous Huxley novel imagines a single global state where people are bred in hatcheries and kept content with the drug soma?",
+    "answer": "Brave New World",
+    "funFact": "The title comes from Miranda's line in Shakespeare's 'The Tempest': 'O brave new world, that has such people in't!'",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "B-25",
+    "letter": "B",
+    "question": "Which 1928 orchestral piece by Maurice Ravel repeats a single melody over an unchanging snare-drum rhythm, growing ever louder?",
+    "answer": "Boléro",
+    "funFact": "Torvill and Dean skated to it at the 1984 Winter Olympics and won gold with perfect 6.0 scores from every judge for artistic impression.",
+    "category": "Music",
+    "difficulty": "medium"
+  },
+  {
+    "id": "B-26",
+    "letter": "B",
+    "question": "Which 1982 Ridley Scott film follows Rick Deckard as he hunts down rogue replicants?",
+    "answer": "Blade Runner",
+    "funFact": "It is set in Los Angeles in November 2019 and is based on Philip K. Dick's novel 'Do Androids Dream of Electric Sheep?'",
+    "category": "Movies",
+    "difficulty": "medium"
+  },
+  {
+    "id": "B-27",
+    "letter": "B",
+    "question": "What term describes a period in which share prices have fallen 20% or more from a recent peak?",
+    "answer": "Bear market",
+    "funFact": "One popular explanation is that a bear swipes its paws downwards, while a bull thrusts its horns upwards, hence a rising 'bull market'.",
+    "category": "Business",
+    "difficulty": "medium"
+  },
+  {
+    "id": "B-28",
+    "letter": "B",
+    "question": "Which Hindu god, the creator in the Trimurti alongside Vishnu and Shiva, is usually shown with four heads?",
+    "answer": "Brahma",
+    "funFact": "Despite his importance, very few temples are dedicated to him; the best known is at Pushkar in Rajasthan, India.",
+    "category": "Religion",
+    "difficulty": "medium"
+  },
+  {
+    "id": "B-29",
+    "letter": "B",
+    "question": "What name is given to the random jiggling of tiny particles suspended in a fluid, which Einstein explained in 1905?",
+    "answer": "Brownian motion",
+    "funFact": "It is named after the botanist Robert Brown, who saw it in particles from pollen grains in 1827. Einstein's explanation helped prove that atoms really exist.",
+    "category": "Science",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "B-30",
+    "letter": "B",
+    "question": "Which 1917 British government statement backed the creation of 'a national home for the Jewish people' in Palestine?",
+    "answer": "Balfour Declaration",
+    "funFact": "It was a letter of just 67 words, sent by the Foreign Secretary to Lord Rothschild.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "B-31",
+    "letter": "B",
+    "question": "What name is given to an object too massive to be a planet but too small to sustain hydrogen fusion like a true star?",
+    "answer": "Brown dwarf",
+    "funFact": "Often called 'failed stars', the first were confirmed in 1995. Most glow faintly, mainly in infrared light.",
+    "category": "Space",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "B-32",
+    "letter": "B",
+    "question": "Which beginner-friendly programming language was created at Dartmouth College in the USA in 1964?",
+    "answer": "BASIC",
+    "funFact": "Microsoft's very first product, in 1975, was a version of it for the Altair 8800 home computer.",
+    "category": "Technology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "B-33",
+    "letter": "B",
+    "question": "Which tree-dwelling South-East Asian mammal, nicknamed the 'bearcat', is famous for smelling of buttered popcorn?",
+    "answer": "Binturong",
+    "funFact": "The smell comes from the same chemical that gives popcorn its aroma. Despite its nickname it is neither a bear nor a cat, but a relative of civets.",
+    "category": "Animals",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "B-34",
+    "letter": "B",
+    "question": "Which 9th-century monument on the Indonesian island of Java is the world's largest Buddhist temple?",
+    "answer": "Borobudur",
+    "funFact": "For centuries it lay hidden under volcanic ash and jungle, and was brought to the world's attention in 1814 under British rule by Thomas Stamford Raffles.",
+    "category": "Landmarks",
     "difficulty": "tricky"
   },
   {
@@ -721,6 +937,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "C-24",
+    "letter": "C",
+    "question": "What is the world's largest inland body of water, bordered by Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan?",
+    "answer": "Caspian Sea",
+    "funFact": "Despite its name it is usually classed as a lake, the largest on Earth. Its sturgeon were historically the source of most of the world's caviar.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "C-25",
+    "letter": "C",
+    "question": "Which 1961 Joseph Heller novel gave its title to the English phrase for a no-win situation caused by contradictory rules?",
+    "answer": "Catch-22",
+    "funFact": "The book was originally going to be called 'Catch-18', but the number was changed to avoid confusion with Leon Uris's novel 'Mila 18'.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "C-26",
+    "letter": "C",
+    "question": "Which 1941 film follows a reporter trying to decode a press tycoon's dying word, 'Rosebud'?",
+    "answer": "Citizen Kane",
+    "funFact": "Orson Welles was only 25 when he co-wrote, directed and starred in it.",
+    "category": "Movies",
+    "difficulty": "medium"
+  },
+  {
+    "id": "C-27",
+    "letter": "C",
+    "question": "Which dwarf planet is the largest object in the asteroid belt between Mars and Jupiter?",
+    "answer": "Ceres",
+    "funFact": "Discovered by Giuseppe Piazzi in 1801, it was counted as a full planet for about half a century.",
+    "category": "Space",
+    "difficulty": "medium"
+  },
+  {
+    "id": "C-28",
+    "letter": "C",
+    "question": "In Greek myth, which three-headed dog guards the gates of the underworld?",
+    "answer": "Cerberus",
+    "funFact": "Capturing it and bringing it up from the underworld was the twelfth and final labour of Heracles.",
+    "category": "Mythology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "C-29",
+    "letter": "C",
+    "question": "Which Frankish king was crowned Emperor of the Romans by the Pope on Christmas Day in the year 800?",
+    "answer": "Charlemagne",
+    "funFact": "He is often called the 'Father of Europe'. His biographer Einhard wrote that he kept writing tablets under his pillow, trying to learn to write late in life.",
+    "category": "World leaders",
+    "difficulty": "medium"
+  },
+  {
+    "id": "C-30",
+    "letter": "C",
+    "question": "Which soft alkali metal is used in atomic clocks to define the official length of one second?",
+    "answer": "Caesium",
+    "funFact": "One second is defined as 9,192,631,770 oscillations of radiation from a caesium-133 atom.",
+    "category": "Science",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "C-31",
+    "letter": "C",
+    "question": "Which North African city, near modern Tunis, was destroyed by Rome in 146 BC at the end of the Third Punic War?",
+    "answer": "Carthage",
+    "funFact": "The famous story that the Romans sowed salt into its soil afterwards appears to be a much later invention; no ancient source mentions it.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "C-32",
+    "letter": "C",
+    "question": "Which Italian term describes strong contrasts between light and dark in painting, as used by Caravaggio and Rembrandt?",
+    "answer": "Chiaroscuro",
+    "funFact": "It literally means 'light-dark'. Its most extreme, dramatic form is known as tenebrism.",
+    "category": "Art",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "C-33",
+    "letter": "C",
+    "question": "What name is given to an ornamental solo passage, often improvised, near the end of a concerto movement?",
+    "answer": "Cadenza",
+    "funFact": "In his 'Emperor' Piano Concerto, Beethoven wrote the passage out in full and told the soloist not to add one of their own.",
+    "category": "Music",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "C-34",
+    "letter": "C",
+    "question": "What name is given to the curve formed by a chain or cable hanging freely between two supports?",
+    "answer": "Catenary",
+    "funFact": "It comes from the Latin 'catena', meaning chain. Antoni Gaudí used hanging-chain models, turned upside down, to design his arches.",
+    "category": "Mathematics",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "C-35",
+    "letter": "C",
+    "question": "Which Italian word, meaning 'door-bolt', names the ultra-defensive system made famous by Inter Milan in the 1960s?",
+    "answer": "Catenaccio",
+    "funFact": "Under coach Helenio Herrera, Inter used it to win the European Cup in both 1964 and 1965.",
+    "category": "Football",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-C-01",
     "letter": "C",
     "picture": "🐪",
@@ -966,6 +1290,114 @@
     "answer": "Damascus",
     "funFact": "Damascus has been lived in for thousands of years and is mentioned in the Bible.",
     "category": "Geography",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "D-23",
+    "letter": "D",
+    "question": "Which salt lake on the border of Jordan and Israel lies at the lowest land elevation on Earth?",
+    "answer": "Dead Sea",
+    "funFact": "Its shore lies more than 400 metres below sea level, and its water is so salty that swimmers float without effort.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "D-24",
+    "letter": "D",
+    "question": "What name is given to the great survey of England's land and property ordered by William the Conqueror in 1086?",
+    "answer": "Domesday Book",
+    "funFact": "Its name compared it to the Last Judgement, because its records could not be challenged or appealed.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "D-25",
+    "letter": "D",
+    "question": "Which Florentine poet wrote the 'Divine Comedy', a journey through Hell, Purgatory and Paradise?",
+    "answer": "Dante",
+    "funFact": "He wrote it in his Tuscan dialect instead of Latin, which helped make Tuscan the basis of modern standard Italian.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "D-26",
+    "letter": "D",
+    "question": "Which 1964 Stanley Kubrick satire has the subtitle 'Or: How I Learned to Stop Worrying and Love the Bomb'?",
+    "answer": "Dr. Strangelove",
+    "funFact": "Peter Sellers played three different roles in it, including the US President.",
+    "category": "Movies",
+    "difficulty": "medium"
+  },
+  {
+    "id": "D-27",
+    "letter": "D",
+    "question": "What name is given to the invisible material, detectable only through its gravity, that outweighs ordinary atoms in the universe by about five to one?",
+    "answer": "Dark matter",
+    "funFact": "Fritz Zwicky first inferred it in 1933 from galaxies in the Coma Cluster, and Vera Rubin's studies of spinning galaxies in the 1970s made the case far stronger.",
+    "category": "Space",
+    "difficulty": "medium"
+  },
+  {
+    "id": "D-28",
+    "letter": "D",
+    "question": "Which Chinese leader launched the 'Reform and Opening Up' market reforms from 1978?",
+    "answer": "Deng Xiaoping",
+    "funFact": "He is remembered for saying it does not matter whether a cat is black or white, as long as it catches mice.",
+    "category": "World leaders",
+    "difficulty": "medium"
+  },
+  {
+    "id": "D-29",
+    "letter": "D",
+    "question": "What name is given to the change in pitch you hear as an ambulance siren races past you?",
+    "answer": "Doppler effect",
+    "funFact": "Christian Doppler proposed it in 1842, and it was tested in 1845 using musicians playing on a moving train in the Netherlands.",
+    "category": "Science",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "D-30",
+    "letter": "D",
+    "question": "What name is given to the scandal that divided France after a Jewish army captain was wrongly convicted of treason in 1894?",
+    "answer": "Dreyfus affair",
+    "funFact": "Émile Zola's famous open letter 'J'accuse...!' in 1898 accused the army of a cover-up, and Zola had to flee to England.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "D-31",
+    "letter": "D",
+    "question": "Which anti-art movement, born in Zurich during the First World War, took its name from a nonsense word?",
+    "answer": "Dada",
+    "funFact": "'Dada' is French children's slang for a hobby horse. The movement's Cabaret Voltaire nightclub opened in Zurich in 1916.",
+    "category": "Art",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "D-32",
+    "letter": "D",
+    "question": "In Greek myth, which master craftsman built the Labyrinth for King Minos and made wings of feathers and wax?",
+    "answer": "Daedalus",
+    "funFact": "He escaped Crete on those wings, but his son Icarus flew too close to the Sun, the wax melted, and he fell into the sea.",
+    "category": "Mythology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "D-33",
+    "letter": "D",
+    "question": "Which Japanese stock, made from kombu seaweed and bonito flakes, is the base of miso soup?",
+    "answer": "Dashi",
+    "funFact": "In 1908 the chemist Kikunae Ikeda found the source of its savoury taste in kombu, naming it 'umami' and leading to the creation of MSG.",
+    "category": "Food",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "D-34",
+    "letter": "D",
+    "question": "Which Sanskrit word for duty, cosmic order and the Buddha's teaching is symbolised by the wheel on India's flag?",
+    "answer": "Dharma",
+    "funFact": "The wheel on the flag is the Ashoka Chakra, and it has 24 spokes.",
+    "category": "Religion",
     "difficulty": "tricky"
   },
   {
@@ -1217,6 +1649,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "E-23",
+    "letter": "E",
+    "question": "What name is given to the measure of disorder in a system, which the second law of thermodynamics says always increases in an isolated system?",
+    "answer": "Entropy",
+    "funFact": "Rudolf Clausius coined the word in 1865 from the Greek for 'transformation'.",
+    "category": "Science",
+    "difficulty": "medium"
+  },
+  {
+    "id": "E-24",
+    "letter": "E",
+    "question": "Which remote Chilean territory in the Pacific Ocean is famous for its giant stone moai statues?",
+    "answer": "Easter Island",
+    "funFact": "It got its European name because the Dutch explorer Jacob Roggeveen arrived there on Easter Sunday in 1722.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "E-25",
+    "letter": "E",
+    "question": "Which Jane Austen heroine is described in the opening line as 'handsome, clever, and rich'?",
+    "answer": "Emma",
+    "funFact": "Austen said she was writing about 'a heroine whom no one but myself will much like'.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "E-26",
+    "letter": "E",
+    "question": "Which 2004 film stars Jim Carrey and Kate Winslet as ex-lovers who have their memories of each other erased?",
+    "answer": "Eternal Sunshine of the Spotless Mind",
+    "funFact": "Its title comes from Alexander Pope's poem 'Eloisa to Abelard', and its screenplay won an Oscar.",
+    "category": "Movies",
+    "difficulty": "medium"
+  },
+  {
+    "id": "E-27",
+    "letter": "E",
+    "question": "Which of Jupiter's four Galilean moons is the smallest, and is thought to hide a liquid-water ocean beneath its icy crust?",
+    "answer": "Europa",
+    "funFact": "NASA launched its Europa Clipper spacecraft in 2024 to study whether that hidden ocean could support life.",
+    "category": "Space",
+    "difficulty": "medium"
+  },
+  {
+    "id": "E-28",
+    "letter": "E",
+    "question": "Which flightless bird, the second-tallest in the world, appears with the kangaroo on Australia's coat of arms?",
+    "answer": "Emu",
+    "funFact": "In 1932 Australian soldiers with machine guns fought a so-called 'Emu War' against the birds in Western Australia, and the emus are widely judged to have won.",
+    "category": "Animals",
+    "difficulty": "medium"
+  },
+  {
+    "id": "E-29",
+    "letter": "E",
+    "question": "Which ancient Athenian playwright wrote the tragedies 'Medea' and 'The Bacchae'?",
+    "answer": "Euripides",
+    "funFact": "He wrote about 90 plays, and 18 or 19 survive, more than those of Aeschylus and Sophocles combined.",
+    "category": "Literature",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "E-30",
+    "letter": "E",
+    "question": "Which room-sized machine, completed in the USA in 1945, is often called the first general-purpose electronic computer?",
+    "answer": "ENIAC",
+    "funFact": "It used about 18,000 vacuum tubes and weighed around 27 tonnes.",
+    "category": "Technology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "E-31",
+    "letter": "E",
+    "question": "Which Greek goddess of strife set off the events leading to the Trojan War by tossing a golden apple among the goddesses?",
+    "answer": "Eris",
+    "funFact": "A dwarf planet discovered in 2005 was named after her, fittingly, since its discovery sparked the debate that demoted Pluto.",
+    "category": "Mythology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "E-32",
+    "letter": "E",
+    "question": "Which fencing weapon allows touches anywhere on the body and has no right-of-way rules?",
+    "answer": "Épée",
+    "funFact": "If both fencers hit each other within about a twenty-fifth of a second, both score a point.",
+    "category": "Sport",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "E-33",
+    "letter": "E",
+    "question": "Which hormone made by the kidneys boosts red blood cell production and became notorious as a doping drug in endurance cycling?",
+    "answer": "Erythropoietin (EPO)",
+    "funFact": "A synthetic version was developed in the 1980s to treat anaemia in people with kidney disease.",
+    "category": "Health",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "E-34",
+    "letter": "E",
+    "question": "Which 1899 Edward Elgar orchestral work portrays his friends in music and contains the famous 'Nimrod' section?",
+    "answer": "Enigma Variations",
+    "funFact": "Elgar hinted that a famous hidden tune runs through the whole work without being played, and nobody has ever conclusively identified it.",
+    "category": "Music",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-E-01",
     "letter": "E",
     "picture": "🥚",
@@ -1465,6 +2005,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "F-23",
+    "letter": "F",
+    "question": "Which North Atlantic archipelago, a self-governing part of the Danish realm, lies roughly between Iceland and Norway?",
+    "answer": "Faroe Islands",
+    "funFact": "Its name is often translated as 'sheep islands', and sheep there outnumber people.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "F-24",
+    "letter": "F",
+    "question": "Which Mexican painter, famous for her self-portraits, was married to the muralist Diego Rivera?",
+    "answer": "Frida Kahlo",
+    "funFact": "She began painting while confined to bed after a terrible bus accident at the age of 18.",
+    "category": "Art",
+    "difficulty": "medium"
+  },
+  {
+    "id": "F-25",
+    "letter": "F",
+    "question": "Which Italian director made 'La Dolce Vita' and '8½'?",
+    "answer": "Federico Fellini",
+    "funFact": "The word 'paparazzi' comes from Paparazzo, a celebrity photographer in 'La Dolce Vita'.",
+    "category": "Movies",
+    "difficulty": "medium"
+  },
+  {
+    "id": "F-26",
+    "letter": "F",
+    "question": "What name is given to the backwards, head-first high-jump technique that won gold at the 1968 Mexico City Olympics?",
+    "answer": "Fosbury flop",
+    "funFact": "Its inventor won the gold medal with it, and today almost every elite high jumper uses the technique. It only became safe once soft foam landing mats replaced sand pits.",
+    "category": "Sport",
+    "difficulty": "medium"
+  },
+  {
+    "id": "F-27",
+    "letter": "F",
+    "question": "Which walled palace complex in Beijing was home to Chinese emperors for nearly 500 years?",
+    "answer": "Forbidden City",
+    "funFact": "Today it houses the Palace Museum. Legend says it has 9,999 rooms, just short of the 10,000 said to belong to heaven.",
+    "category": "Landmarks",
+    "difficulty": "medium"
+  },
+  {
+    "id": "F-28",
+    "letter": "F",
+    "question": "Which Spanish general ruled as dictator from the end of the Civil War in 1939 until his death in 1975?",
+    "answer": "Francisco Franco",
+    "funFact": "After his death, King Juan Carlos I led Spain's transition to democracy.",
+    "category": "World leaders",
+    "difficulty": "medium"
+  },
+  {
+    "id": "F-29",
+    "letter": "F",
+    "question": "Which experiment, first shown publicly in Paris in 1851, used a long swinging weight to demonstrate the rotation of the Earth?",
+    "answer": "Foucault pendulum",
+    "funFact": "At the North Pole its swing would turn a full circle in about a day, while at the equator it would not turn at all.",
+    "category": "Science",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "F-30",
+    "letter": "F",
+    "question": "Which Russian novelist wrote 'Crime and Punishment' and 'The Brothers Karamazov'?",
+    "answer": "Fyodor Dostoevsky",
+    "funFact": "In 1849 he was led out to face a firing squad, only to be reprieved at the last moment; the execution had been staged.",
+    "category": "Literature",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "F-31",
+    "letter": "F",
+    "question": "What name is given to the puzzle of why, if alien civilisations should be common, we have seen no sign of them?",
+    "answer": "Fermi paradox",
+    "funFact": "The physicist it is named after reportedly raised it over lunch at Los Alamos in 1950, asking: 'Where is everybody?'",
+    "category": "Space",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "F-32",
+    "letter": "F",
+    "question": "In Norse myth, which giant wolf, a son of Loki, is fated to swallow Odin at Ragnarök?",
+    "answer": "Fenrir",
+    "funFact": "The gods bound him with a magical ribbon made from impossible things, such as the sound of a cat's footsteps and the roots of a mountain.",
+    "category": "Mythology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "F-33",
+    "letter": "F",
+    "question": "Which Japanese pufferfish delicacy can be deadly if it is prepared wrongly?",
+    "answer": "Fugu",
+    "funFact": "Its organs contain tetrodotoxin, a poison far deadlier than cyanide, so chefs in Japan need a special licence to serve it.",
+    "category": "Food",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "F-34",
+    "letter": "F",
+    "question": "Which melancholic Portuguese song style, linked to the feeling of 'saudade', is strongly associated with Lisbon?",
+    "answer": "Fado",
+    "funFact": "Its name probably comes from the Latin 'fatum', meaning fate, and UNESCO added it to its list of intangible cultural heritage in 2011.",
+    "category": "Music",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-F-01",
     "letter": "F",
     "picture": "🦊",
@@ -1710,6 +2358,114 @@
     "answer": "Gulf of Guinea",
     "funFact": "The point where the Equator crosses the Prime Meridian lies in the Gulf of Guinea.",
     "category": "Geography",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "G-23",
+    "letter": "G",
+    "question": "Which Colombian author wrote 'One Hundred Years of Solitude'?",
+    "answer": "Gabriel García Márquez",
+    "funFact": "He won the Nobel Prize in Literature in 1982. The novel is set in Macondo, a fictional town inspired by his childhood home of Aracataca.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "G-24",
+    "letter": "G",
+    "question": "Which Mongol leader founded the largest contiguous land empire in history?",
+    "answer": "Genghis Khan",
+    "funFact": "His birth name was Temüjin. The location of his grave is still unknown, as he reportedly asked to be buried in secret.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "G-25",
+    "letter": "G",
+    "question": "Which vast desert stretches across northern China and southern Mongolia?",
+    "answer": "Gobi",
+    "funFact": "In the 1920s, explorer Roy Chapman Andrews found some of the first known dinosaur eggs there.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "G-26",
+    "letter": "G",
+    "question": "Which moon of Jupiter is the largest moon in the Solar System?",
+    "answer": "Ganymede",
+    "funFact": "It is bigger than the planet Mercury, and it is the only moon known to have its own magnetic field.",
+    "category": "Space",
+    "difficulty": "medium"
+  },
+  {
+    "id": "G-27",
+    "letter": "G",
+    "question": "Which Ridley Scott film starring Russell Crowe as a Roman general won the Oscar for Best Picture in 2001?",
+    "answer": "Gladiator",
+    "funFact": "Actor Oliver Reed died during filming, so computer effects were used to complete some of his scenes.",
+    "category": "Movies",
+    "difficulty": "medium"
+  },
+  {
+    "id": "G-28",
+    "letter": "G",
+    "question": "Which Spanish architect designed Barcelona's Sagrada Família basilica?",
+    "answer": "Gaudí",
+    "funFact": "Construction began in 1882 and is still not finished. He died in 1926 after being hit by a tram.",
+    "category": "Art",
+    "difficulty": "medium"
+  },
+  {
+    "id": "G-29",
+    "letter": "G",
+    "question": "What is the name of the 'hunger hormone', produced mainly in the stomach, that tells the brain it is time to eat?",
+    "answer": "Ghrelin",
+    "funFact": "Its levels rise before meals and fall after eating, and studies show that lack of sleep pushes them higher.",
+    "category": "Health",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "G-30",
+    "letter": "G",
+    "question": "In an ancient Mesopotamian epic, which king of Uruk searches for the secret of immortality?",
+    "answer": "Gilgamesh",
+    "funFact": "The epic is one of the oldest surviving works of literature, and it includes a great flood story strikingly similar to Noah's.",
+    "category": "Mythology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "G-31",
+    "letter": "G",
+    "question": "What name is given to the traditional ensemble of Java and Bali, built around gongs and bronze metallophones?",
+    "answer": "Gamelan",
+    "funFact": "The composer Claude Debussy heard one at the 1889 Paris World's Fair, and it influenced his music for years.",
+    "category": "Music",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "G-32",
+    "letter": "G",
+    "question": "Which Italian cycling Grand Tour awards its leader a pink jersey?",
+    "answer": "Giro d'Italia",
+    "funFact": "The jersey is pink because the race was founded in 1909 by the sports newspaper La Gazzetta dello Sport, which is printed on pink paper.",
+    "category": "Sport",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "G-33",
+    "letter": "G",
+    "question": "Which measure of income inequality runs from 0 (everyone earns the same) to 1 (one person earns everything)?",
+    "answer": "Gini coefficient",
+    "funFact": "It is named after the Italian statistician Corrado Gini, who published it in 1912.",
+    "category": "Business",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "G-34",
+    "letter": "G",
+    "question": "Which critically endangered crocodilian of the Indian subcontinent has a very long, thin snout for catching fish?",
+    "answer": "Gharial",
+    "funFact": "Adult males grow a bulbous lump on the tip of the snout called a 'ghara', named after a traditional Indian clay pot.",
+    "category": "Animals",
     "difficulty": "tricky"
   },
   {
@@ -1970,6 +2726,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "H-24",
+    "letter": "H",
+    "question": "Which Carthaginian general crossed the Alps with war elephants to invade Italy?",
+    "answer": "Hannibal",
+    "funFact": "His victory at Cannae in 216 BC, where he encircled a much larger Roman army, is still studied in military academies.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "H-25",
+    "letter": "H",
+    "question": "What is the northernmost of Japan's four main islands?",
+    "answer": "Hokkaido",
+    "funFact": "Its capital, Sapporo, hosted the 1972 Winter Olympics and holds a famous snow and ice sculpture festival every February.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "H-26",
+    "letter": "H",
+    "question": "Which Japanese artist created the woodblock print 'The Great Wave off Kanagawa'?",
+    "answer": "Hokusai",
+    "funFact": "The print is part of his series 'Thirty-six Views of Mount Fuji', and he used around 30 different artistic names during his life.",
+    "category": "Art",
+    "difficulty": "medium"
+  },
+  {
+    "id": "H-27",
+    "letter": "H",
+    "question": "Which Japanese director co-founded Studio Ghibli and made 'Spirited Away'?",
+    "answer": "Hayao Miyazaki",
+    "funFact": "'Spirited Away' won the Oscar for Best Animated Feature in 2003, the first anime ever to do so.",
+    "category": "Movies",
+    "difficulty": "medium"
+  },
+  {
+    "id": "H-28",
+    "letter": "H",
+    "question": "Which comet is visible from Earth about every 75 to 76 years and last appeared in 1986?",
+    "answer": "Halley's Comet",
+    "funFact": "Mark Twain was born in 1835 when it appeared, predicted he would 'go out with it', and died in 1910, the day after its closest approach to the Sun.",
+    "category": "Space",
+    "difficulty": "medium"
+  },
+  {
+    "id": "H-29",
+    "letter": "H",
+    "question": "Which number system uses base 16, with the letters A to F standing for the values 10 to 15?",
+    "answer": "Hexadecimal",
+    "funFact": "Web colours are written this way: #FF0000 is pure red.",
+    "category": "Technology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "H-30",
+    "letter": "H",
+    "question": "Which German-born author wrote the novels 'Siddhartha' and 'Steppenwolf'?",
+    "answer": "Hermann Hesse",
+    "funFact": "He won the Nobel Prize in Literature in 1946, and the rock band Steppenwolf took its name from his novel.",
+    "category": "Literature",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "H-31",
+    "letter": "H",
+    "question": "In Norse mythology, which watchman god guards Bifröst, the rainbow bridge to Asgard?",
+    "answer": "Heimdall",
+    "funFact": "He is said to need less sleep than a bird, and he will blow the horn Gjallarhorn to announce Ragnarök.",
+    "category": "Mythology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "H-32",
+    "letter": "H",
+    "question": "What name is given to Muhammad's journey from Mecca to Medina in 622, which marks the start of the Islamic calendar?",
+    "answer": "Hijra",
+    "funFact": "Years in the Islamic calendar are marked AH, from the Latin 'Anno Hegirae', meaning 'in the year of the Hijra'.",
+    "category": "Religion",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "H-33",
+    "letter": "H",
+    "question": "Which stomach bacterium did Australian doctor Barry Marshall deliberately swallow in 1984 to prove it causes ulcers?",
+    "answer": "Helicobacter pylori",
+    "funFact": "He fell ill within days, proving his point, and he shared the 2005 Nobel Prize in Medicine with his colleague Robin Warren.",
+    "category": "Health",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "H-34",
+    "letter": "H",
+    "question": "Which royal dynasty ruled Austria for over six centuries and gave its name to a famously protruding jaw?",
+    "answer": "Habsburg",
+    "funFact": "The family grew powerful through marriages more than wars, summed up in the motto 'Let others wage war; you, happy Austria, marry'.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "H-35",
+    "letter": "H",
+    "question": "What name is given to the faint radiation that black holes are predicted to give off because of quantum effects?",
+    "answer": "Hawking radiation",
+    "funFact": "If it exists, black holes slowly lose mass and could eventually evaporate completely. It has never been directly observed.",
+    "category": "Space",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-H-01",
     "letter": "H",
     "picture": "🚁",
@@ -2215,6 +3079,114 @@
     "answer": "Ijaw",
     "funFact": "Former President Goodluck Jonathan is Ijaw.",
     "category": "Nigeria",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "I-23",
+    "letter": "I",
+    "question": "Which great river, flowing mainly through Pakistan, gave the Indian subcontinent its name?",
+    "answer": "Indus",
+    "funFact": "Cities of the Indus Valley civilisation, such as Mohenjo-daro, had covered drains and planned streets more than 4,000 years ago.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "I-24",
+    "letter": "I",
+    "question": "Which South American civilisation built Machu Picchu in the 15th century?",
+    "answer": "Inca",
+    "funFact": "The empire had no known writing system, so officials kept records with knotted cords called quipu.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "I-25",
+    "letter": "I",
+    "question": "Which ancient Greek epic poem tells of the anger of Achilles during the Trojan War?",
+    "answer": "Iliad",
+    "funFact": "The famous wooden horse never appears in it. The poem ends with Hector's funeral, before Troy falls.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "I-26",
+    "letter": "I",
+    "question": "What name is given to forms of the same element whose atoms have different numbers of neutrons?",
+    "answer": "Isotope",
+    "funFact": "Carbon-14, which has a half-life of about 5,730 years, is used to date organic remains up to around 50,000 years old.",
+    "category": "Science",
+    "difficulty": "medium"
+  },
+  {
+    "id": "I-27",
+    "letter": "I",
+    "question": "Which Russian-born composer wrote the ballets 'The Firebird' and 'The Rite of Spring'?",
+    "answer": "Igor Stravinsky",
+    "funFact": "At the 1913 Paris premiere of 'The Rite of Spring', the audience made so much noise that the dancers could hardly hear the orchestra.",
+    "category": "Music",
+    "difficulty": "medium"
+  },
+  {
+    "id": "I-28",
+    "letter": "I",
+    "question": "Who became India's first female prime minister in 1966?",
+    "answer": "Indira Gandhi",
+    "funFact": "She was the daughter of Jawaharlal Nehru and was not related to Mahatma Gandhi.",
+    "category": "World leaders",
+    "difficulty": "medium"
+  },
+  {
+    "id": "I-29",
+    "letter": "I",
+    "question": "Which moon of Jupiter is the most volcanically active body in the Solar System?",
+    "answer": "Io",
+    "funFact": "Its volcanoes are powered by tidal heating from Jupiter's gravity. They were discovered in 1979 from Voyager 1 images.",
+    "category": "Space",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "I-30",
+    "letter": "I",
+    "question": "Which Swedish director made 'The Seventh Seal', in which a knight plays chess with Death?",
+    "answer": "Ingmar Bergman",
+    "funFact": "The chess scene is one of the most parodied images in cinema history, appearing in everything from comedies to cartoons.",
+    "category": "Movies",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "I-31",
+    "letter": "I",
+    "question": "Which wild mountain goat of the Alps has long, ridged horns that curve backwards?",
+    "answer": "Ibex",
+    "funFact": "Alpine ibex have been photographed climbing the almost vertical wall of Italy's Cingino Dam to lick salt from the stones.",
+    "category": "Animals",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "I-32",
+    "letter": "I",
+    "question": "Which art movement got its name from a critic mocking a Monet painting of Le Havre harbour at dawn, shown in 1874?",
+    "answer": "Impressionism",
+    "funFact": "The painting was stolen from a Paris museum in 1985 and recovered in Corsica in 1990.",
+    "category": "Art",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "I-33",
+    "letter": "I",
+    "question": "Which Egyptian goddess, wife of Osiris and mother of Horus, gathered the pieces of her murdered husband's body?",
+    "answer": "Isis",
+    "funFact": "Her worship spread across the Roman Empire, and a temple to her still stands in the ruins of Pompeii.",
+    "category": "Mythology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "I-34",
+    "letter": "I",
+    "question": "A lack of which element in the diet causes goitre, a swelling of the thyroid gland?",
+    "answer": "Iodine",
+    "funFact": "Switzerland and the United States began adding it to table salt in the 1920s, one of the cheapest public-health measures ever.",
+    "category": "Health",
     "difficulty": "tricky"
   },
   {
@@ -2475,6 +3447,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "J-24",
+    "letter": "J",
+    "question": "Which Irish author wrote the novel 'Ulysses'?",
+    "answer": "James Joyce",
+    "funFact": "The whole novel takes place in Dublin on a single day, 16 June 1904, which fans celebrate every year as Bloomsday.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "J-25",
+    "letter": "J",
+    "question": "Which French heroine was burned at the stake in Rouen in 1431?",
+    "answer": "Joan of Arc",
+    "funFact": "She was about 19 when she died, and the Catholic Church made her a saint in 1920, almost 500 years later.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "J-26",
+    "letter": "J",
+    "question": "Which American painter became famous for dripping and pouring paint onto canvases laid on the floor?",
+    "answer": "Jackson Pollock",
+    "funFact": "Time magazine nicknamed him 'Jack the Dripper' in 1956.",
+    "category": "Art",
+    "difficulty": "medium"
+  },
+  {
+    "id": "J-27",
+    "letter": "J",
+    "question": "Which 1975 Steven Spielberg film is often called the first summer blockbuster?",
+    "answer": "Jaws",
+    "funFact": "The mechanical shark, nicknamed Bruce after Spielberg's lawyer, broke down so often that the shark is barely seen for much of the film.",
+    "category": "Movies",
+    "difficulty": "medium"
+  },
+  {
+    "id": "J-28",
+    "letter": "J",
+    "question": "Which infrared space telescope, launched on Christmas Day 2021, succeeded Hubble as NASA's flagship observatory?",
+    "answer": "James Webb Space Telescope",
+    "funFact": "Its 6.5-metre mirror is made of 18 gold-coated hexagonal segments that had to unfold in space.",
+    "category": "Space",
+    "difficulty": "medium"
+  },
+  {
+    "id": "J-29",
+    "letter": "J",
+    "question": "Who was India's first prime minister after independence in 1947?",
+    "answer": "Jawaharlal Nehru",
+    "funFact": "India celebrates Children's Day on 14 November, his birthday, because of his fondness for children.",
+    "category": "World leaders",
+    "difficulty": "medium"
+  },
+  {
+    "id": "J-30",
+    "letter": "J",
+    "question": "Which two-faced Roman god of beginnings and doorways gave his name to a month?",
+    "answer": "Janus",
+    "funFact": "The doors of his temple in Rome were left open in times of war and closed only in times of peace.",
+    "category": "Mythology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "J-31",
+    "letter": "J",
+    "question": "Which ancient Indian religion, whose great teacher was Mahavira, makes strict non-violence its central principle?",
+    "answer": "Jainism",
+    "funFact": "Some of its monks gently sweep the ground in front of them so they do not step on insects.",
+    "category": "Religion",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "J-32",
+    "letter": "J",
+    "question": "Which martial art, founded in Tokyo in 1882 and meaning 'gentle way', made its Olympic debut in 1964?",
+    "answer": "Judo",
+    "funFact": "At those 1964 Tokyo Games, the Dutch giant Anton Geesink won the open category, stunning the Japanese crowd.",
+    "category": "Sport",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "J-33",
+    "letter": "J",
+    "question": "Which elite infantry corps of the Ottoman Empire was violently abolished in 1826?",
+    "answer": "Janissaries",
+    "funFact": "They were originally recruited by taking Christian boys from the Balkans and training them as soldiers loyal only to the sultan.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "J-34",
+    "letter": "J",
+    "question": "What name is given to the bright orange, spiral-shaped fried sweet soaked in syrup, popular across South Asia?",
+    "answer": "Jalebi",
+    "funFact": "A very similar sweet called zoolbia is a favourite in Iran, especially during Ramadan.",
+    "category": "Food",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "J-35",
+    "letter": "J",
+    "question": "Which Saudi port city on the Red Sea is the main arrival point for pilgrims travelling to Mecca?",
+    "answer": "Jeddah",
+    "funFact": "Its historic old quarter, Al-Balad, with tall coral-stone houses, is a UNESCO World Heritage Site.",
+    "category": "Geography",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-J-01",
     "letter": "J",
     "picture": "👖",
@@ -2732,6 +3812,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "K-24",
+    "letter": "K",
+    "question": "Which Japanese-born British author wrote 'The Remains of the Day' and 'Never Let Me Go'?",
+    "answer": "Kazuo Ishiguro",
+    "funFact": "He won the Nobel Prize in Literature in 2017, and he has written song lyrics for the jazz singer Stacey Kent.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "K-25",
+    "letter": "K",
+    "question": "Which grandson of Genghis Khan founded the Yuan dynasty in China?",
+    "answer": "Kublai Khan",
+    "funFact": "Marco Polo claimed to have served at his court, and his summer capital, Xanadu, inspired a famous poem by Samuel Taylor Coleridge.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "K-26",
+    "letter": "K",
+    "question": "What is the second-highest mountain on Earth, on the border of Pakistan and China?",
+    "answer": "K2",
+    "funFact": "Its name is a 19th-century survey label: 'K' for the Karakoram range and '2' for the second peak listed.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "K-27",
+    "letter": "K",
+    "question": "Which 1933 film ends with a giant ape climbing the Empire State Building?",
+    "answer": "King Kong",
+    "funFact": "The ape on screen was a stop-motion model only about 46 centimetres tall.",
+    "category": "Movies",
+    "difficulty": "medium"
+  },
+  {
+    "id": "K-28",
+    "letter": "K",
+    "question": "What name is given to the core of an operating system that controls the hardware?",
+    "answer": "Kernel",
+    "funFact": "Linus Torvalds released the first Linux one in 1991, describing it as 'just a hobby'.",
+    "category": "Technology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "K-29",
+    "letter": "K",
+    "question": "Which Hindu god, an avatar of Vishnu, delivers the teachings of the Bhagavad Gita?",
+    "answer": "Krishna",
+    "funFact": "He is often shown with blue skin and playing a flute.",
+    "category": "Religion",
+    "difficulty": "medium"
+  },
+  {
+    "id": "K-30",
+    "letter": "K",
+    "question": "What name is given to the series of chemical reactions, also called the citric acid cycle, that cells use to release energy?",
+    "answer": "Krebs cycle",
+    "funFact": "It is named after the German-born biochemist Hans Krebs, who shared the 1953 Nobel Prize in Medicine for the discovery.",
+    "category": "Science",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "K-31",
+    "letter": "K",
+    "question": "Which Prussian city's seven bridges inspired the puzzle Leonhard Euler solved in 1736, founding graph theory?",
+    "answer": "Königsberg",
+    "funFact": "Euler proved you cannot cross every bridge exactly once. The city is now Kaliningrad in Russia.",
+    "category": "Mathematics",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "K-32",
+    "letter": "K",
+    "question": "Which German electronic band, formed in Düsseldorf in 1970, released 'Autobahn' and 'Trans-Europe Express'?",
+    "answer": "Kraftwerk",
+    "funFact": "Afrika Bambaataa's 1982 hip hop hit 'Planet Rock' borrowed the melody of 'Trans-Europe Express'.",
+    "category": "Music",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "K-33",
+    "letter": "K",
+    "question": "Which flightless, nocturnal parrot from New Zealand is the heaviest parrot in the world?",
+    "answer": "Kakapo",
+    "funFact": "So few survive that every bird is named and tracked by conservationists.",
+    "category": "Animals",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "K-34",
+    "letter": "K",
+    "question": "Which Japanese word for 'continuous improvement' was made famous by Toyota's management methods?",
+    "answer": "Kaizen",
+    "funFact": "Toyota's production system also gave the world 'kanban', the card-based scheduling method now used by many software teams.",
+    "category": "Business",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "K-35",
+    "letter": "K",
+    "question": "What is the Japanese art of repairing broken pottery with lacquer mixed with gold?",
+    "answer": "Kintsugi",
+    "funFact": "The idea is to celebrate the cracks as part of the object's history instead of hiding them.",
+    "category": "Art",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-K-01",
     "letter": "K",
     "picture": "🔑",
@@ -2977,6 +4165,114 @@
     "answer": "Lafia",
     "funFact": "Nasarawa State was created out of Plateau State in 1996.",
     "category": "Nigeria",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "L-23",
+    "letter": "L",
+    "question": "Which Russian author wrote 'War and Peace' and 'Anna Karenina'?",
+    "answer": "Leo Tolstoy",
+    "funFact": "He was nominated for the Nobel Prize in Literature several times but never won it.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "L-24",
+    "letter": "L",
+    "question": "Which French king, known as the Sun King, made the Palace of Versailles his seat of power?",
+    "answer": "Louis XIV",
+    "funFact": "He reigned for 72 years, longer than any other monarch of a major European country.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "L-25",
+    "letter": "L",
+    "question": "Which Bolivian city, at about 3,600 metres, is the highest seat of government in the world?",
+    "answer": "La Paz",
+    "funFact": "It is not Bolivia's only capital: the constitutional capital is Sucre.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "L-26",
+    "letter": "L",
+    "question": "Which 2016 musical starring Ryan Gosling and Emma Stone was wrongly announced as the Best Picture winner at the Oscars?",
+    "answer": "La La Land",
+    "funFact": "The presenters had been handed the wrong envelope. The real winner, 'Moonlight', was announced a few minutes later.",
+    "category": "Movies",
+    "difficulty": "medium"
+  },
+  {
+    "id": "L-27",
+    "letter": "L",
+    "question": "Which Italian tenor, one of the Three Tenors, made the aria 'Nessun dorma' a worldwide hit?",
+    "answer": "Luciano Pavarotti",
+    "funFact": "His recording became the theme of the BBC's coverage of the 1990 World Cup in Italy.",
+    "category": "Music",
+    "difficulty": "medium"
+  },
+  {
+    "id": "L-28",
+    "letter": "L",
+    "question": "Which Danish company, founded by a carpenter in 1932, makes interlocking plastic bricks?",
+    "answer": "Lego",
+    "funFact": "The name comes from the Danish 'leg godt', meaning 'play well'.",
+    "category": "Business",
+    "difficulty": "medium"
+  },
+  {
+    "id": "L-29",
+    "letter": "L",
+    "question": "What name is given to the five points in space where a small object can keep a fixed position relative to two large orbiting bodies, such as the Sun and Earth?",
+    "answer": "Lagrange point",
+    "funFact": "They are named after the mathematician Joseph-Louis Lagrange, and thousands of 'Trojan' asteroids gather at two of Jupiter's.",
+    "category": "Space",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "L-30",
+    "letter": "L",
+    "question": "Which laser-based sensing technology, used by many self-driving cars, measures distance with pulses of light?",
+    "answer": "Lidar",
+    "funFact": "Archaeologists used it from aircraft to reveal thousands of hidden Maya structures under the Guatemalan jungle.",
+    "category": "Technology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "L-31",
+    "letter": "L",
+    "question": "Which Soviet goalkeeper, nicknamed the 'Black Spider', won the Ballon d'Or in 1963?",
+    "answer": "Lev Yashin",
+    "funFact": "He was the first goalkeeper to win it, and the Ballon d'Or's best-goalkeeper prize, created in 2019, is named after him.",
+    "category": "Football",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "L-32",
+    "letter": "L",
+    "question": "Who was Singapore's first prime minister, leading the country from 1959 to 1990?",
+    "answer": "Lee Kuan Yew",
+    "funFact": "His eldest son, Lee Hsien Loong, later served as prime minister for twenty years.",
+    "category": "World leaders",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "L-33",
+    "letter": "L",
+    "question": "In which Tibetan city does the Potala Palace, the former winter home of the Dalai Lama, stand?",
+    "answer": "Lhasa",
+    "funFact": "At about 3,650 metres above sea level, it is one of the highest cities in the world.",
+    "category": "Landmarks",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "L-34",
+    "letter": "L",
+    "question": "Which Alpine principality is one of only two doubly landlocked countries in the world?",
+    "answer": "Liechtenstein",
+    "funFact": "The other is Uzbekistan. Liechtenstein has had no army since 1868.",
+    "category": "Geography",
     "difficulty": "tricky"
   },
   {
@@ -3246,6 +4542,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "M-25",
+    "letter": "M",
+    "question": "Which light metal burns with a dazzling white flame and sits at the centre of every chlorophyll molecule?",
+    "answer": "Magnesium",
+    "funFact": "Early photographers lit their subjects by igniting magnesium ribbon or powder, the first practical camera flash.",
+    "category": "Science",
+    "difficulty": "medium"
+  },
+  {
+    "id": "M-26",
+    "letter": "M",
+    "question": "Which dynasty, founded by Babur after the First Battle of Panipat in 1526, went on to build the Taj Mahal?",
+    "answer": "Mughal Empire",
+    "funFact": "Babur was descended from Timur on his father's side and from Genghis Khan on his mother's.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "M-27",
+    "letter": "M",
+    "question": "Which is Southeast Asia's longest river, flowing through six countries from the Tibetan Plateau to Vietnam?",
+    "answer": "Mekong",
+    "funFact": "In Vietnam its delta is called Cuu Long, meaning 'Nine Dragons', after the river's many mouths.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "M-28",
+    "letter": "M",
+    "question": "Which Japanese conglomerate, whose logo shows three red diamonds, began as a shipping firm in 1870?",
+    "answer": "Mitsubishi",
+    "funFact": "The name joins 'mitsu' (three) and 'hishi' (water chestnut), a word Japanese uses for a diamond shape.",
+    "category": "Business",
+    "difficulty": "medium"
+  },
+  {
+    "id": "M-29",
+    "letter": "M",
+    "question": "Which hormone, released by the pineal gland as it gets dark, helps regulate the sleep-wake cycle?",
+    "answer": "Melatonin",
+    "funFact": "Blue light from phone and laptop screens can suppress its release, which is why late-night scrolling can delay sleep.",
+    "category": "Health",
+    "difficulty": "medium"
+  },
+  {
+    "id": "M-30",
+    "letter": "M",
+    "question": "Which 1965 prediction by a future Intel co-founder says the number of transistors on a chip doubles roughly every two years?",
+    "answer": "Moore's law",
+    "funFact": "Gordon Moore first predicted a doubling every year, then revised it to every two years in 1975.",
+    "category": "Technology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "M-31",
+    "letter": "M",
+    "question": "What is the name of the fictional town at the heart of Gabriel García Márquez's 'One Hundred Years of Solitude'?",
+    "answer": "Macondo",
+    "funFact": "García Márquez said he took the name from a banana plantation he saw near his childhood home of Aracataca, Colombia.",
+    "category": "Literature",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "M-32",
+    "letter": "M",
+    "question": "Primes of the form 2 to the power n, minus 1, are named after which 17th-century French friar and mathematician?",
+    "answer": "Marin Mersenne",
+    "funFact": "Since 1996 nearly every new 'largest known prime' has been one of these, found by the volunteer computing project GIMPS.",
+    "category": "Mathematics",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "M-33",
+    "letter": "M",
+    "question": "What name is given to the dark basaltic plains on the Moon, which early astronomers took to be seas?",
+    "answer": "Maria",
+    "funFact": "Apollo 11 landed in one of them, the Sea of Tranquillity, in July 1969.",
+    "category": "Space",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "M-34",
+    "letter": "M",
+    "question": "Which Egyptian goddess of truth and cosmic order had her feather weighed against the hearts of the dead?",
+    "answer": "Ma'at",
+    "funFact": "Pharaohs were often shown offering a small figure of her to the gods, as proof that they upheld order in the world.",
+    "category": "Mythology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "M-35",
+    "letter": "M",
+    "question": "What name is given to the small group of mammals that lay eggs?",
+    "answer": "Monotremes",
+    "funFact": "The male platypus has venomous spurs on its hind legs, which is very rare among mammals.",
+    "category": "Animals",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "M-36",
+    "letter": "M",
+    "question": "Which 1927 German silent film by Fritz Lang depicts a futuristic city split between wealthy planners and underground workers?",
+    "answer": "Metropolis",
+    "funFact": "It was the first film to be listed on UNESCO's Memory of the World Register, in 2001.",
+    "category": "Movies",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-M-01",
     "letter": "M",
     "picture": "🐒",
@@ -3503,6 +4907,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "N-24",
+    "letter": "N",
+    "question": "Which Japanese fermented soybean dish is famous for its strong smell and sticky, stringy texture?",
+    "answer": "Natto",
+    "funFact": "It is traditionally eaten over rice at breakfast and is one of the richest food sources of vitamin K2.",
+    "category": "Food",
+    "difficulty": "medium"
+  },
+  {
+    "id": "N-25",
+    "letter": "N",
+    "question": "What is the name of the captain of the submarine Nautilus in Jules Verne's 'Twenty Thousand Leagues Under the Seas'?",
+    "answer": "Nemo",
+    "funFact": "Nemo is Latin for 'nobody', echoing Odysseus, who told the Cyclops that his name was 'Nobody'.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "N-26",
+    "letter": "N",
+    "question": "Which NASA probe made the first close flyby of Pluto, in 2015?",
+    "answer": "New Horizons",
+    "funFact": "It carries some of the ashes of Clyde Tombaugh, the American astronomer who discovered Pluto in 1930.",
+    "category": "Space",
+    "difficulty": "medium"
+  },
+  {
+    "id": "N-27",
+    "letter": "N",
+    "question": "Which Seattle band released the 1991 album 'Nevermind'?",
+    "answer": "Nirvana",
+    "funFact": "The baby swimming on the album cover was just four months old when he was photographed.",
+    "category": "Music",
+    "difficulty": "medium"
+  },
+  {
+    "id": "N-28",
+    "letter": "N",
+    "question": "Which company, famous for its mobile phones, began in 1865 as a paper mill in Finland?",
+    "answer": "Nokia",
+    "funFact": "It is named after the Finnish town of Nokia, where it built its second mill in 1868.",
+    "category": "Business",
+    "difficulty": "medium"
+  },
+  {
+    "id": "N-29",
+    "letter": "N",
+    "question": "Which huge ancient designs, including a hummingbird, a monkey and a spider, are drawn into the desert of southern Peru?",
+    "answer": "Nazca Lines",
+    "funFact": "They were made by removing the dark surface stones to reveal lighter ground, and the dry, windless climate has preserved them for about 2,000 years.",
+    "category": "Landmarks",
+    "difficulty": "medium"
+  },
+  {
+    "id": "N-30",
+    "letter": "N",
+    "question": "Which purpose-built city replaced Yangon as the capital of Myanmar in the mid-2000s?",
+    "answer": "Naypyidaw",
+    "funFact": "Its name is usually translated as 'abode of kings'.",
+    "category": "Geography",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "N-31",
+    "letter": "N",
+    "question": "In which French city did King Henry IV sign the 1598 edict granting rights to Protestants?",
+    "answer": "Nantes",
+    "funFact": "When Louis XIV revoked the edict in 1685, hundreds of thousands of Huguenots fled France, many to England, the Netherlands and Prussia.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "N-32",
+    "letter": "N",
+    "question": "In Norse mythology, what name is given to the female beings who shape the fates of gods and humans?",
+    "answer": "Norns",
+    "funFact": "The best known, Urd, Verdandi and Skuld, are often linked to past, present and future, and they water the roots of the world tree Yggdrasil.",
+    "category": "Mythology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "N-33",
+    "letter": "N",
+    "question": "A deficiency of which B vitamin causes the disease pellagra?",
+    "answer": "Niacin",
+    "funFact": "Pellagra's classic signs are known as the 'four Ds': dermatitis, diarrhoea, dementia and death.",
+    "category": "Health",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "N-34",
+    "letter": "N",
+    "question": "Which Austrian three-time Formula One champion raced again just six weeks after being badly burned at the 1976 German Grand Prix?",
+    "answer": "Niki Lauda",
+    "funFact": "Away from the track he also founded his own airline, Lauda Air.",
+    "category": "Sport",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "N-35",
+    "letter": "N",
+    "question": "Which element, made in 1940, was the first transuranium element ever produced?",
+    "answer": "Neptunium",
+    "funFact": "It was named after a planet because it follows uranium in the periodic table, just as that planet follows Uranus.",
+    "category": "Science",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-N-01",
     "letter": "N",
     "picture": "🪺",
@@ -3748,6 +5260,114 @@
     "answer": "Obudu",
     "funFact": "The resort hosts an annual international mountain race up the plateau.",
     "category": "Nigeria",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "O-23",
+    "letter": "O",
+    "question": "What name is given to the vast, theorised shell of icy bodies at the far edge of the solar system, thought to be the source of long-period comets?",
+    "answer": "Oort cloud",
+    "funFact": "It is named after the Dutch astronomer Jan Oort, who proposed it in 1950, and no object in it has ever been directly observed.",
+    "category": "Space",
+    "difficulty": "medium"
+  },
+  {
+    "id": "O-24",
+    "letter": "O",
+    "question": "Which Turkish state, founded in Anatolia around 1299, captured Constantinople in 1453?",
+    "answer": "Ottoman Empire",
+    "funFact": "It lasted more than six centuries, until its sultanate was abolished in 1922.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "O-25",
+    "letter": "O",
+    "question": "What name is given to the instrumental piece that opens an opera or musical?",
+    "answer": "Overture",
+    "funFact": "Tchaikovsky's '1812 Overture' famously calls for real cannon fire in its finale.",
+    "category": "Music",
+    "difficulty": "medium"
+  },
+  {
+    "id": "O-26",
+    "letter": "O",
+    "question": "Which legendary Greek musician travelled to the underworld to bring back his wife Eurydice?",
+    "answer": "Orpheus",
+    "funFact": "In one version of the legend, his severed head kept singing as it floated down a river and out to the island of Lesbos.",
+    "category": "Mythology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "O-27",
+    "letter": "O",
+    "question": "Which forest-dwelling African mammal with zebra-striped legs is the giraffe's closest living relative?",
+    "answer": "Okapi",
+    "funFact": "It was unknown to Western science until 1901, and like the giraffe it can clean its own ears with its long tongue.",
+    "category": "Animals",
+    "difficulty": "medium"
+  },
+  {
+    "id": "O-28",
+    "letter": "O",
+    "question": "Which organisation of oil-exporting countries was founded in Baghdad in 1960?",
+    "answer": "OPEC",
+    "funFact": "Its headquarters moved from Geneva to Vienna in 1965, even though Austria is not a member.",
+    "category": "Business",
+    "difficulty": "medium"
+  },
+  {
+    "id": "O-29",
+    "letter": "O",
+    "question": "Which platinum-group metal is generally regarded as the densest naturally occurring element?",
+    "answer": "Osmium",
+    "funFact": "Its name comes from the Greek 'osme', meaning smell, because its oxide has a sharp odour.",
+    "category": "Science",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "O-30",
+    "letter": "O",
+    "question": "In George Orwell's 'Nineteen Eighty-Four', what is the name of the superstate ruled by Big Brother?",
+    "answer": "Oceania",
+    "funFact": "Orwell's working title for the novel was 'The Last Man in Europe'.",
+    "category": "Literature",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "O-31",
+    "letter": "O",
+    "question": "Which major South American river flows mostly through Venezuela before reaching the Atlantic?",
+    "answer": "Orinoco",
+    "funFact": "It gives its name to the Orinoco crocodile, one of the most endangered crocodiles in the world.",
+    "category": "Geography",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "O-32",
+    "letter": "O",
+    "question": "What name is given to the 1960s abstract art style, associated with Bridget Riley and Victor Vasarely, that uses patterns to create illusions of movement?",
+    "answer": "Op art",
+    "funFact": "The short name was popularised by Time magazine in 1964.",
+    "category": "Art",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "O-33",
+    "letter": "O",
+    "question": "Which Japanese savoury pancake's name roughly means 'grilled as you like it'?",
+    "answer": "Okonomiyaki",
+    "funFact": "Osaka and Hiroshima have rival styles; the Hiroshima version is built up in layers and includes noodles.",
+    "category": "Food",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "O-34",
+    "letter": "O",
+    "question": "What name is given to the cells that build new bone?",
+    "answer": "Osteoblasts",
+    "funFact": "Their partners, osteoclasts, break bone down, so your skeleton is constantly being rebuilt throughout your life.",
+    "category": "Health",
     "difficulty": "tricky"
   },
   {
@@ -3999,6 +5619,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "P-23",
+    "letter": "P",
+    "question": "Which Dutch painter is famous for grids of black lines filled with blocks of red, yellow and blue?",
+    "answer": "Piet Mondrian",
+    "funFact": "His late work 'Broadway Boogie Woogie' was inspired by the street grid of Manhattan and by boogie-woogie jazz.",
+    "category": "Art",
+    "difficulty": "medium"
+  },
+  {
+    "id": "P-24",
+    "letter": "P",
+    "question": "Which radioactive element did Marie and Pierre Curie discover in 1898, naming it after Marie's homeland?",
+    "answer": "Polonium",
+    "funFact": "The Curies chose the name to draw attention to Poland, which at the time was divided between other empires and had no state of its own.",
+    "category": "Science",
+    "difficulty": "medium"
+  },
+  {
+    "id": "P-25",
+    "letter": "P",
+    "question": "Which mountain range forms most of the border between France and Spain?",
+    "answer": "Pyrenees",
+    "funFact": "The small country of Andorra sits high in these mountains, between the two larger nations.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "P-26",
+    "letter": "P",
+    "question": "Which triangular array of numbers, in which each entry is the sum of the two directly above it, is named after a 17th-century French thinker?",
+    "answer": "Pascal's triangle",
+    "funFact": "It was known centuries earlier in China, where it is called Yang Hui's triangle.",
+    "category": "Mathematics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "P-27",
+    "letter": "P",
+    "question": "Which scaly, ant-eating mammal is often described as the most trafficked mammal in the world?",
+    "answer": "Pangolin",
+    "funFact": "Its scales are made of keratin, the same protein as human fingernails, and it rolls into a tight ball when threatened.",
+    "category": "Animals",
+    "difficulty": "medium"
+  },
+  {
+    "id": "P-28",
+    "letter": "P",
+    "question": "Which red spice, made from dried and ground peppers, is the signature flavour of Hungarian goulash?",
+    "answer": "Paprika",
+    "funFact": "The Hungarian scientist Albert Szent-Györgyi isolated vitamin C partly from paprika peppers and won a Nobel Prize in 1937.",
+    "category": "Food",
+    "difficulty": "medium"
+  },
+  {
+    "id": "P-29",
+    "letter": "P",
+    "question": "Which Italian composer wrote the operas 'La Bohème', 'Tosca' and 'Madama Butterfly'?",
+    "answer": "Puccini",
+    "funFact": "He died before finishing 'Turandot'; at its 1926 premiere the conductor Toscanini laid down his baton at the point where Puccini had stopped writing.",
+    "category": "Music",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "P-30",
+    "letter": "P",
+    "question": "Which Athenian statesman led the city in its 5th-century BC golden age and championed the building of the Parthenon?",
+    "answer": "Pericles",
+    "funFact": "He died in 429 BC during a plague that swept through Athens early in the war with Sparta.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "P-31",
+    "letter": "P",
+    "question": "What name is given to the point in a planet's orbit when it is closest to the Sun?",
+    "answer": "Perihelion",
+    "funFact": "Earth reaches this point in early January, in the middle of the northern hemisphere's winter.",
+    "category": "Space",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "P-32",
+    "letter": "P",
+    "question": "In 'Moby-Dick', what is the name of Captain Ahab's whaling ship?",
+    "answer": "Pequod",
+    "funFact": "Herman Melville named it after the Pequot, a Native American people of Connecticut.",
+    "category": "Literature",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "P-33",
+    "letter": "P",
+    "question": "What name is given to the '80/20 rule', the idea that roughly 80% of effects come from 20% of causes?",
+    "answer": "Pareto principle",
+    "funFact": "It is named after the Italian economist who observed that about 80% of the land in Italy was owned by 20% of the people.",
+    "category": "Business",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "P-34",
+    "letter": "P",
+    "question": "What Greek-derived name is given to the first five books of the Hebrew Bible?",
+    "answer": "Pentateuch",
+    "funFact": "In Judaism these books form the Torah, traditionally attributed to Moses.",
+    "category": "Religion",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-P-01",
     "letter": "P",
     "picture": "🍍",
@@ -4247,6 +5975,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "Q-23",
+    "letter": "Q",
+    "question": "What name is given to the fundamental particles that combine in threes to make protons and neutrons?",
+    "answer": "Quark",
+    "funFact": "Physicist Murray Gell-Mann took the name from a line in James Joyce's 'Finnegans Wake': 'Three quarks for Muster Mark!'",
+    "category": "Science",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Q-24",
+    "letter": "Q",
+    "question": "Which Australian state has Brisbane as its capital?",
+    "answer": "Queensland",
+    "funFact": "Almost all of the Great Barrier Reef, the world's largest coral reef system, lies off its coast.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Q-25",
+    "letter": "Q",
+    "question": "Which American producer worked with Michael Jackson on the album 'Thriller'?",
+    "answer": "Quincy Jones",
+    "funFact": "He also produced the 1985 charity single 'We Are the World' and won 28 Grammy Awards.",
+    "category": "Music",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Q-26",
+    "letter": "Q",
+    "question": "Which Christian movement, founded by George Fox in 17th-century England, is formally called the Religious Society of Friends?",
+    "answer": "Quakers",
+    "funFact": "The American colony of Pennsylvania was founded by the Quaker William Penn as a haven for religious freedom.",
+    "category": "Religion",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Q-27",
+    "letter": "Q",
+    "question": "Which Andean seed, often eaten like a grain, was a staple food of the Inca?",
+    "answer": "Quinoa",
+    "funFact": "The United Nations declared 2013 the International Year of Quinoa.",
+    "category": "Food",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Q-28",
+    "letter": "Q",
+    "question": "Which feathered-serpent god was worshipped by the Aztecs and other peoples of ancient Mexico?",
+    "answer": "Quetzalcoatl",
+    "funFact": "The Maya knew a similar god as Kukulkan, and the great pyramid at Chichen Itza is dedicated to him.",
+    "category": "Mythology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Q-29",
+    "letter": "Q",
+    "question": "What name is given to the extremely bright cores of distant galaxies, powered by gas falling into supermassive black holes?",
+    "answer": "Quasar",
+    "funFact": "The name is short for 'quasi-stellar radio source', because on early photographs they looked just like stars.",
+    "category": "Space",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Q-30",
+    "letter": "Q",
+    "question": "Which ruling house first unified China in 221 BC, standardising its writing, coins and weights?",
+    "answer": "Qin dynasty",
+    "funFact": "Its first emperor was buried with the Terracotta Army, which farmers found by chance while digging a well in 1974.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Q-31",
+    "letter": "Q",
+    "question": "In 'Moby-Dick', which tattooed harpooner from a South Sea island becomes Ishmael's closest friend?",
+    "answer": "Queequeg",
+    "funFact": "The coffin he had built when he fell ill ends up as the life buoy that saves Ishmael at the end of the novel.",
+    "category": "Literature",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Q-32",
+    "letter": "Q",
+    "question": "In figure skating, what name is given to a jump with four full rotations in the air?",
+    "answer": "Quad",
+    "funFact": "The American skater Ilia Malinin landed the first quadruple Axel in competition in 2022.",
+    "category": "Sport",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Q-33",
+    "letter": "Q",
+    "question": "What name is given to the basic unit of information in a quantum computer, which can be in a mix of 0 and 1 at once?",
+    "answer": "Qubit",
+    "funFact": "Many quantum computers must be cooled to a fraction of a degree above absolute zero, colder than outer space.",
+    "category": "Technology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Q-34",
+    "letter": "Q",
+    "question": "Which tall brick victory tower in Delhi, begun around 1200, is a UNESCO World Heritage Site?",
+    "answer": "Qutb Minar",
+    "funFact": "In the same complex stands the Iron Pillar of Delhi, which has resisted rust for more than 1,600 years.",
+    "category": "Landmarks",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-Q-01",
     "letter": "Q",
     "picture": "❓",
@@ -4492,6 +6328,114 @@
     "answer": "Renaissance",
     "funFact": "The Renaissance began in Florence, Italy.",
     "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "R-23",
+    "letter": "R",
+    "question": "Which Baltic capital city stands on the Daugava river?",
+    "answer": "Riga",
+    "funFact": "Its centre has one of the finest collections of Art Nouveau buildings in the world.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "R-24",
+    "letter": "R",
+    "question": "Which radioactive noble gas seeps out of rocks and soil and can build up in basements?",
+    "answer": "Radon",
+    "funFact": "After smoking, it is the second most common cause of lung cancer.",
+    "category": "Science",
+    "difficulty": "medium"
+  },
+  {
+    "id": "R-25",
+    "letter": "R",
+    "question": "Which Dutch master painted 'The Night Watch'?",
+    "answer": "Rembrandt",
+    "funFact": "Despite its name, the painting shows a daytime scene; it only looked like night because its varnish darkened over time.",
+    "category": "Art",
+    "difficulty": "medium"
+  },
+  {
+    "id": "R-26",
+    "letter": "R",
+    "question": "What is the SI unit of plane angle, with just over six of them in a full turn?",
+    "answer": "Radian",
+    "funFact": "One of them is about 57.3 degrees, and a full circle is exactly 2 pi of them.",
+    "category": "Mathematics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "R-27",
+    "letter": "R",
+    "question": "In Norse mythology, what name is given to the prophesied end of the world, when the gods fight their final battle?",
+    "answer": "Ragnarök",
+    "funFact": "Thor is fated to kill the giant serpent Jörmungandr, then die from its venom after walking nine steps.",
+    "category": "Mythology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "R-28",
+    "letter": "R",
+    "question": "Which credit-card-sized computer, launched in 2012 by a UK foundation, was designed to help children learn to code?",
+    "answer": "Raspberry Pi",
+    "funFact": "The fruit name follows a tradition of fruit-named computer firms, and the 'Pi' comes from the Python programming language.",
+    "category": "Technology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "R-29",
+    "letter": "R",
+    "question": "Which French revolutionary, nicknamed 'the Incorruptible', dominated the Committee of Public Safety during the Reign of Terror?",
+    "answer": "Robespierre",
+    "funFact": "He was himself sent to the guillotine in July 1794, the day after he fell from power.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "R-30",
+    "letter": "R",
+    "question": "Which 1938 Daphne du Maurier novel opens with the line 'Last night I dreamt I went to Manderley again'?",
+    "answer": "Rebecca",
+    "funFact": "The narrator, the second Mrs de Winter, is never given a first name.",
+    "category": "Literature",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "R-31",
+    "letter": "R",
+    "question": "Which Jamaican music style of the mid-1960s, slower than ska, came just before reggae?",
+    "answer": "Rocksteady",
+    "funFact": "In 2018 UNESCO added Jamaican reggae music to its list of the world's intangible cultural heritage.",
+    "category": "Music",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "R-32",
+    "letter": "R",
+    "question": "Which European Space Agency mission put the Philae lander on a comet in 2014?",
+    "answer": "Rosetta",
+    "funFact": "It was named after the Rosetta Stone, in the hope that it would help unlock the secrets of the early solar system.",
+    "category": "Space",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "R-33",
+    "letter": "R",
+    "question": "What name is given to hoofed mammals such as cattle, sheep and giraffes that chew the cud?",
+    "answer": "Ruminants",
+    "funFact": "Microbes in their multi-chambered stomachs ferment tough plant matter, releasing methane in the process.",
+    "category": "Animals",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "R-34",
+    "letter": "R",
+    "question": "Which French blue cheese, made from sheep's milk, must be aged in the natural caves of Mont Combalou?",
+    "answer": "Roquefort",
+    "funFact": "In 1925 it became the first French cheese to receive a protected designation of origin.",
+    "category": "Food",
     "difficulty": "tricky"
   },
   {
@@ -4752,6 +6696,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "S-24",
+    "letter": "S",
+    "question": "What name is given to the process by which a solid turns directly into a gas without first becoming a liquid?",
+    "answer": "Sublimation",
+    "funFact": "Dry ice, which is solid carbon dioxide, does this at about minus 78 degrees Celsius, which is why it makes stage fog without leaving a puddle.",
+    "category": "Science",
+    "difficulty": "medium"
+  },
+  {
+    "id": "S-25",
+    "letter": "S",
+    "question": "Which author won the 1981 Booker Prize for 'Midnight's Children'?",
+    "answer": "Salman Rushdie",
+    "funFact": "The novel was later voted the 'Booker of Bookers' in 1993 and the 'Best of the Booker' in 2008.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "S-26",
+    "letter": "S",
+    "question": "Which region of the North Atlantic is the only 'sea' with no land coastline, bounded instead by ocean currents?",
+    "answer": "Sargasso Sea",
+    "funFact": "European and American eels travel thousands of kilometres to spawn there, a journey scientists only pieced together in the 20th century.",
+    "category": "Geography",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "S-27",
+    "letter": "S",
+    "question": "Which Mughal emperor commissioned the Taj Mahal as a tomb for his wife Mumtaz Mahal?",
+    "answer": "Shah Jahan",
+    "funFact": "He spent his last years held prisoner by his own son, Aurangzeb, in Agra Fort, reportedly within sight of the Taj Mahal.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "S-28",
+    "letter": "S",
+    "question": "What name is given to the radius that a mass would have to be squeezed inside to become a black hole?",
+    "answer": "Schwarzschild radius",
+    "funFact": "Karl Schwarzschild worked out this solution to Einstein's equations in 1915 while serving in the German army on the Russian front.",
+    "category": "Space",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "S-29",
+    "letter": "S",
+    "question": "Which Florentine painter created 'The Birth of Venus' and 'Primavera'?",
+    "answer": "Sandro Botticelli",
+    "funFact": "Botticelli was a nickname meaning 'little barrel', reportedly first given to his older brother.",
+    "category": "Art",
+    "difficulty": "medium"
+  },
+  {
+    "id": "S-30",
+    "letter": "S",
+    "question": "Which Russian composer and pianist wrote the 'Rhapsody on a Theme of Paganini'?",
+    "answer": "Sergei Rachmaninoff",
+    "funFact": "After his First Symphony flopped, he fell into depression and was treated by Dr Nikolai Dahl, to whom he dedicated his hugely popular Second Piano Concerto.",
+    "category": "Music",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "S-31",
+    "letter": "S",
+    "question": "Which computer worm, discovered in 2010, sabotaged centrifuges at Iran's uranium enrichment plant?",
+    "answer": "Stuxnet",
+    "funFact": "It is often called the first cyberweapon known to cause physical damage to industrial equipment.",
+    "category": "Technology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "S-32",
+    "letter": "S",
+    "question": "Which disease, caused by a lack of vitamin C, killed huge numbers of sailors on long voyages?",
+    "answer": "Scurvy",
+    "funFact": "In 1747 the naval surgeon James Lind showed that citrus fruit cured it, in one of the first controlled clinical trials.",
+    "category": "Health",
+    "difficulty": "medium"
+  },
+  {
+    "id": "S-33",
+    "letter": "S",
+    "question": "What is the Japanese name for thin noodles made from buckwheat flour?",
+    "answer": "Soba",
+    "funFact": "Many Japanese families eat 'toshikoshi soba' on New Year's Eve, symbolising letting go of the hardships of the year.",
+    "category": "Food",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "S-34",
+    "letter": "S",
+    "question": "In Greek mythology, which king was condemned to push a boulder up a hill forever, only for it to roll back down?",
+    "answer": "Sisyphus",
+    "funFact": "Albert Camus used the myth in a famous 1942 essay, concluding that 'one must imagine Sisyphus happy'.",
+    "category": "Mythology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "S-35",
+    "letter": "S",
+    "question": "Which 2001 Studio Ghibli film, about a girl trapped in a world of spirits, won the Oscar for Best Animated Feature?",
+    "answer": "Spirited Away",
+    "funFact": "It was the first non-English-language film to win that Oscar, and it stayed Japan's highest-grossing film for almost two decades.",
+    "category": "Movies",
+    "difficulty": "medium"
+  },
+  {
     "id": "PIC-S-01",
     "letter": "S",
     "picture": "🐍",
@@ -4997,6 +7049,114 @@
     "answer": "Tripoli",
     "funFact": "There is also a city called Tripoli in Lebanon.",
     "category": "Africa",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "T-23",
+    "letter": "T",
+    "question": "Which element, atomic number 43, was the first element to be produced artificially?",
+    "answer": "Technetium",
+    "funFact": "Its name comes from the Greek for 'artificial', and one form of it is used in tens of millions of medical imaging scans every year.",
+    "category": "Science",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "T-24",
+    "letter": "T",
+    "question": "What is the capital of Georgia, the country in the Caucasus?",
+    "answer": "Tbilisi",
+    "funFact": "The name comes from the old Georgian word for 'warm', after the sulphur hot springs the city was built around.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "T-25",
+    "letter": "T",
+    "question": "What was the name of the Aztec capital, built on an island in Lake Texcoco?",
+    "answer": "Tenochtitlan",
+    "funFact": "Mexico City stands on its ruins, and because the old lakebed is soft, parts of the city are sinking by tens of centimetres a year.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "T-26",
+    "letter": "T",
+    "question": "Which American playwright wrote 'A Streetcar Named Desire' and 'The Glass Menagerie'?",
+    "answer": "Tennessee Williams",
+    "funFact": "His real name was Thomas Lanier Williams; he adopted his famous first name as a pen name in his late twenties.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "T-27",
+    "letter": "T",
+    "question": "Which German novelist wrote 'The Magic Mountain' and 'Death in Venice'?",
+    "answer": "Thomas Mann",
+    "funFact": "He won the Nobel Prize in Literature in 1929, mainly for his first novel, 'Buddenbrooks', written when he was in his twenties.",
+    "category": "Literature",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "T-28",
+    "letter": "T",
+    "question": "Which Venetian Renaissance master painted the 'Assumption of the Virgin' for the Frari church in Venice?",
+    "answer": "Titian",
+    "funFact": "The term 'Titian red', used for auburn hair, comes from the colour he so often gave his subjects' hair.",
+    "category": "Art",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "T-29",
+    "letter": "T",
+    "question": "Which Russian composer wrote the ballets 'Swan Lake' and 'The Nutcracker'?",
+    "answer": "Tchaikovsky",
+    "funFact": "His '1812 Overture' includes parts for real cannon fire in the score.",
+    "category": "Music",
+    "difficulty": "medium"
+  },
+  {
+    "id": "T-30",
+    "letter": "T",
+    "question": "What is the name of Saturn's largest moon, the only moon with a thick atmosphere?",
+    "answer": "Titan",
+    "funFact": "The Huygens probe landed there in 2005, which is still the most distant landing ever made on another world.",
+    "category": "Space",
+    "difficulty": "medium"
+  },
+  {
+    "id": "T-31",
+    "letter": "T",
+    "question": "What is the mathematical name for the ring-doughnut shape?",
+    "answer": "Torus",
+    "funFact": "To a topologist, a coffee mug and a doughnut are the same shape, because each has exactly one hole.",
+    "category": "Mathematics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "T-32",
+    "letter": "T",
+    "question": "What name is given to the 1950 proposal for judging machine intelligence by whether a computer's conversation can be told apart from a human's?",
+    "answer": "Turing test",
+    "funFact": "Alan Turing originally called it 'the imitation game', which became the title of a 2014 film about his wartime code-breaking.",
+    "category": "Technology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "T-33",
+    "letter": "T",
+    "question": "In Greek mythology, which king was punished by standing in water that drained away whenever he tried to drink?",
+    "answer": "Tantalus",
+    "funFact": "He gave English the word 'tantalise', and the metal tantalum was named after him because it does not absorb acid.",
+    "category": "Mythology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "T-34",
+    "letter": "T",
+    "question": "Which New Zealand reptile is the only surviving member of an order that flourished in the age of the dinosaurs?",
+    "answer": "Tuatara",
+    "funFact": "It has a light-sensitive 'third eye' on top of its head, visible in hatchlings before scales grow over it.",
+    "category": "Animals",
     "difficulty": "tricky"
   },
   {
@@ -5248,6 +7408,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "U-23",
+    "letter": "U",
+    "question": "What is the capital of Mongolia?",
+    "answer": "Ulaanbaatar",
+    "funFact": "It is often called the coldest capital city in the world, with an average annual temperature below freezing.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "U-24",
+    "letter": "U",
+    "question": "What is the Aboriginal name of the giant sandstone monolith in central Australia once known as Ayers Rock?",
+    "answer": "Uluru",
+    "funFact": "Climbing it was banned in October 2019, out of respect for its traditional owners, the Anangu people.",
+    "category": "Landmarks",
+    "difficulty": "medium"
+  },
+  {
+    "id": "U-25",
+    "letter": "U",
+    "question": "Which 1516 book by Thomas More gave its name to the idea of a perfect imaginary society?",
+    "answer": "Utopia",
+    "funFact": "More built the word from Greek roots meaning 'no place', with a pun on a similar word meaning 'good place'.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "U-26",
+    "letter": "U",
+    "question": "Which small four-stringed instrument, associated with Hawaii, developed from instruments brought by Portuguese immigrants?",
+    "answer": "Ukulele",
+    "funFact": "Its Hawaiian name is often translated as 'jumping flea', perhaps after the quick movement of a player's fingers.",
+    "category": "Music",
+    "difficulty": "medium"
+  },
+  {
+    "id": "U-27",
+    "letter": "U",
+    "question": "What is the name of the small fleshy structure that hangs down at the back of the throat?",
+    "answer": "Uvula",
+    "funFact": "It helps stop food entering the nasal cavity when you swallow, and in languages such as French it helps produce the throaty 'r' sound.",
+    "category": "Health",
+    "difficulty": "medium"
+  },
+  {
+    "id": "U-28",
+    "letter": "U",
+    "question": "Which operating system, created at Bell Labs in 1969, inspired both Linux and Apple's macOS?",
+    "answer": "Unix",
+    "funFact": "Many computers still count time in seconds from the 'epoch' it uses: midnight on 1 January 1970.",
+    "category": "Technology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "U-29",
+    "letter": "U",
+    "question": "What name is given to the savoury fifth basic taste, identified by the Japanese chemist Kikunae Ikeda in 1908?",
+    "answer": "Umami",
+    "funFact": "Ikeda found it in glutamate from kombu seaweed broth, and went on to patent monosodium glutamate, or MSG.",
+    "category": "Food",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "U-30",
+    "letter": "U",
+    "question": "Which Florence gallery houses Botticelli's 'The Birth of Venus'?",
+    "answer": "Uffizi",
+    "funFact": "Its name means 'offices', because it was built in the 1560s to house the magistrates of Florence under Cosimo I de' Medici.",
+    "category": "Art",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "U-31",
+    "letter": "U",
+    "question": "Which ancient Sumerian city in southern Iraq is traditionally called the birthplace of the prophet Abraham?",
+    "answer": "Ur",
+    "funFact": "Leonard Woolley's excavations there in the 1920s and 1930s uncovered royal tombs full of gold, lyres and the famous 'Standard of Ur'.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "U-32",
+    "letter": "U",
+    "question": "What name is given to the ancient Sanskrit philosophical texts that conclude the Vedas and explore ideas such as Brahman and Atman?",
+    "answer": "Upanishads",
+    "funFact": "The German philosopher Arthur Schopenhauer said reading them had been the consolation of his life and would be the consolation of his death.",
+    "category": "Religion",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "U-33",
+    "letter": "U",
+    "question": "What collective term describes hoofed mammals such as horses, deer and cattle?",
+    "answer": "Ungulates",
+    "funFact": "Whales and dolphins are now classified with the even-toed hoofed mammals, and their closest living relatives are hippos.",
+    "category": "Animals",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "U-34",
+    "letter": "U",
+    "question": "Which Central Asian country is one of only two in the world that are doubly landlocked?",
+    "answer": "Uzbekistan",
+    "funFact": "The other one is Liechtenstein; to reach the sea from either, you must cross at least two other countries.",
+    "category": "Geography",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-U-01",
     "letter": "U",
     "picture": "☂️",
@@ -5493,6 +7761,114 @@
     "answer": "Volleyball",
     "funFact": "Beach volleyball became an Olympic sport in 1996.",
     "category": "Sport",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "V-23",
+    "letter": "V",
+    "question": "In which French palace's Hall of Mirrors was the 1919 peace treaty with Germany signed?",
+    "answer": "Versailles",
+    "funFact": "The choice was symbolic: the German Empire had been proclaimed in that same hall in 1871.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "V-24",
+    "letter": "V",
+    "question": "Which Venetian Baroque composer wrote 'The Four Seasons'?",
+    "answer": "Vivaldi",
+    "funFact": "He was a Catholic priest, nicknamed 'the Red Priest' because of his red hair.",
+    "category": "Music",
+    "difficulty": "medium"
+  },
+  {
+    "id": "V-25",
+    "letter": "V",
+    "question": "Which English modernist writer wrote 'Mrs Dalloway' and 'To the Lighthouse'?",
+    "answer": "Virginia Woolf",
+    "funFact": "She and her husband Leonard ran the Hogarth Press, which published T. S. Eliot's 'The Waste Land' as a book in Britain.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "V-26",
+    "letter": "V",
+    "question": "Which property of a fluid describes its resistance to flow?",
+    "answer": "Viscosity",
+    "funFact": "Pitch looks solid but is a fluid hundreds of billions of times thicker than water; a famous experiment in Australia has watched it drip since 1927.",
+    "category": "Science",
+    "difficulty": "medium"
+  },
+  {
+    "id": "V-27",
+    "letter": "V",
+    "question": "What is the name shared by the two NASA probes launched in 1977 that have both now left the Sun's bubble for interstellar space?",
+    "answer": "Voyager",
+    "funFact": "Each carries a gold-plated record with music, natural sounds and greetings in 55 languages, in case anyone ever finds it.",
+    "category": "Space",
+    "difficulty": "medium"
+  },
+  {
+    "id": "V-28",
+    "letter": "V",
+    "question": "In Norse mythology, what is the name of Odin's great hall, where warriors slain in battle feast?",
+    "answer": "Valhalla",
+    "funFact": "Old Norse poetry says it has 540 doors, each wide enough for 800 warriors to march through side by side.",
+    "category": "Mythology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "V-29",
+    "letter": "V",
+    "question": "Which Spanish court painter created 'Las Meninas', in which he painted himself at work at a large canvas?",
+    "answer": "Velázquez",
+    "funFact": "The mirror at the back of the painting reflects King Philip IV and his queen, as if they were standing where the viewer stands.",
+    "category": "Art",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "V-30",
+    "letter": "V",
+    "question": "What name is given to the weak attractions between molecules that help geckos cling to walls and ceilings?",
+    "answer": "Van der Waals forces",
+    "funFact": "They are named after the Dutch physicist Johannes Diderik van der Waals, who won the Nobel Prize in Physics in 1910.",
+    "category": "Science",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "V-31",
+    "letter": "V",
+    "question": "What is the capital of Laos?",
+    "answer": "Vientiane",
+    "funFact": "Laos is the only landlocked country in Southeast Asia.",
+    "category": "Geography",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "V-32",
+    "letter": "V",
+    "question": "Which wild relative of the llama, living high in the Andes, produces one of the finest and most expensive wools in the world?",
+    "answer": "Vicuña",
+    "funFact": "It is the national animal of Peru and appears on the country's coat of arms.",
+    "category": "Animals",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "V-33",
+    "letter": "V",
+    "question": "What name is given to the thick soup of leeks, potatoes and cream, traditionally served cold?",
+    "answer": "Vichyssoise",
+    "funFact": "Despite its French name, it is usually credited to the French chef Louis Diat, who served it at the Ritz-Carlton in New York in about 1917.",
+    "category": "Food",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "V-34",
+    "letter": "V",
+    "question": "What is the name of the tenth cranial nerve, which runs from the brainstem down into the abdomen and helps slow the heart rate?",
+    "answer": "Vagus",
+    "funFact": "Its name comes from the Latin for 'wandering', because it travels so far through the body.",
+    "category": "Health",
     "difficulty": "tricky"
   },
   {
@@ -5744,6 +8120,114 @@
     "difficulty": "tricky"
   },
   {
+    "id": "W-23",
+    "letter": "W",
+    "question": "What is the capital of New Zealand?",
+    "answer": "Wellington",
+    "funFact": "It is the southernmost capital city of any sovereign country, and it is famous for its strong winds.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "W-24",
+    "letter": "W",
+    "question": "Which pungent green Japanese condiment comes from the grated root-like stem of a plant in the cabbage family?",
+    "answer": "Wasabi",
+    "funFact": "Most of what is served outside Japan is actually horseradish mixed with mustard and green colouring, because the real plant is hard to grow.",
+    "category": "Food",
+    "difficulty": "medium"
+  },
+  {
+    "id": "W-25",
+    "letter": "W",
+    "question": "Which composer, a child prodigy from Salzburg, wrote the operas 'The Magic Flute' and 'Don Giovanni'?",
+    "answer": "Wolfgang Amadeus Mozart",
+    "funFact": "At 14 he reportedly wrote out Allegri's secret 'Miserere' from memory after hearing it in the Sistine Chapel.",
+    "category": "Music",
+    "difficulty": "medium"
+  },
+  {
+    "id": "W-26",
+    "letter": "W",
+    "question": "What system for linking documents over the internet did Tim Berners-Lee invent at CERN, starting in 1989?",
+    "answer": "World Wide Web",
+    "funFact": "The first website ever made, at info.cern.ch, has been restored and can still be visited.",
+    "category": "Technology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "W-27",
+    "letter": "W",
+    "question": "Which American investor, nicknamed the 'Oracle of Omaha', built Berkshire Hathaway into a giant company?",
+    "answer": "Warren Buffett",
+    "funFact": "He bought his first shares at the age of 11, yet made the vast majority of his fortune after his 50th birthday.",
+    "category": "Business",
+    "difficulty": "medium"
+  },
+  {
+    "id": "W-28",
+    "letter": "W",
+    "question": "What name is given to a theoretical tunnel through space-time that could connect two distant points?",
+    "answer": "Wormhole",
+    "funFact": "Einstein and Nathan Rosen described the idea in 1935, so it is also called an Einstein-Rosen bridge.",
+    "category": "Space",
+    "difficulty": "medium"
+  },
+  {
+    "id": "W-29",
+    "letter": "W",
+    "question": "Which German composer wrote 'The Ring of the Nibelung', a cycle of four operas?",
+    "answer": "Wagner",
+    "funFact": "He designed his own opera house at Bayreuth, which opened in 1876 with the first complete performance of the cycle.",
+    "category": "Music",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "W-30",
+    "letter": "W",
+    "question": "What name is given to Germany's democratic state between 1919 and 1933?",
+    "answer": "Weimar Republic",
+    "funFact": "It is named after the town where its constitution was written, because Berlin was considered too unstable at the time.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "W-31",
+    "letter": "W",
+    "question": "Tungsten's chemical symbol W comes from which other name for the element?",
+    "answer": "Wolfram",
+    "funFact": "It comes from German words meaning 'wolf's froth', because its ore was said to devour tin during smelting like a wolf.",
+    "category": "Science",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "W-32",
+    "letter": "W",
+    "question": "Which Australian marsupial is famous for producing cube-shaped droppings?",
+    "answer": "Wombat",
+    "funFact": "It uses the droppings to mark its territory, placing them on rocks and logs, where the flat sides stop them rolling away.",
+    "category": "Animals",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "W-33",
+    "letter": "W",
+    "question": "What is the name of the trophy awarded to the winners of the Rugby World Cup?",
+    "answer": "Webb Ellis Cup",
+    "funFact": "It honours William Webb Ellis, who supposedly picked up the ball during a football match at Rugby School in 1823, though historians doubt the story.",
+    "category": "Sport",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "W-34",
+    "letter": "W",
+    "question": "Which remnant of the Second Temple complex in Jerusalem is Judaism's holiest place of prayer?",
+    "answer": "Western Wall",
+    "funFact": "Visitors push written prayers into its cracks; the notes are collected twice a year and buried on the Mount of Olives.",
+    "category": "Landmarks",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-W-01",
     "letter": "W",
     "picture": "🍉",
@@ -5983,6 +8467,96 @@
     "difficulty": "tricky"
   },
   {
+    "id": "X-22",
+    "letter": "X",
+    "question": "Which Persian king invaded Greece in 480 BC, defeating the Spartans at Thermopylae but losing the naval battle of Salamis?",
+    "answer": "Xerxes",
+    "funFact": "According to Herodotus, when a storm destroyed his bridges over the Hellespont, he ordered the water to be whipped 300 times.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "X-23",
+    "letter": "X",
+    "question": "In Coleridge's poem 'Kubla Khan', where did the Khan decree a 'stately pleasure-dome'?",
+    "answer": "Xanadu",
+    "funFact": "It is based on Shangdu, Kublai Khan's real summer capital in Inner Mongolia, now a UNESCO World Heritage Site.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "X-24",
+    "letter": "X",
+    "question": "Which Spanish midfielder won the Champions League with both Liverpool and Real Madrid, then coached Bayer Leverkusen to an unbeaten Bundesliga title?",
+    "answer": "Xabi Alonso",
+    "funFact": "Leverkusen's 2023-24 season was the first time any team had gone through a whole Bundesliga season unbeaten.",
+    "category": "Football",
+    "difficulty": "medium"
+  },
+  {
+    "id": "X-25",
+    "letter": "X",
+    "question": "What is the largest provincial-level region of China by area, in the country's far north-west?",
+    "answer": "Xinjiang",
+    "funFact": "It covers about a sixth of China and borders eight countries, including Russia, Pakistan and India.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "X-26",
+    "letter": "X",
+    "question": "What is the usual name for the alien creatures in the 'Alien' film series?",
+    "answer": "Xenomorph",
+    "funFact": "The creature was designed by the Swiss artist H. R. Giger, who shared an Oscar for the visual effects of the 1979 film.",
+    "category": "Movies",
+    "difficulty": "medium"
+  },
+  {
+    "id": "X-27",
+    "letter": "X",
+    "question": "Which Athenian soldier and historian wrote the 'Anabasis', about the long retreat of ten thousand Greek mercenaries from Persia?",
+    "answer": "Xenophon",
+    "funFact": "It contains the famous moment when the exhausted soldiers sight the Black Sea and cry out 'Thalatta, thalatta', meaning 'the sea, the sea'.",
+    "category": "Literature",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "X-28",
+    "letter": "X",
+    "question": "What term describes transplanting organs or tissue from one species into another, such as pig hearts into humans?",
+    "answer": "Xenotransplantation",
+    "funFact": "In 2022 surgeons in Maryland, USA, carried out the first transplant of a genetically modified pig heart into a living human patient.",
+    "category": "Health",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "X-29",
+    "letter": "X",
+    "question": "Which thickener, made by bacterial fermentation and labelled E415, is widely used in sauces and gluten-free baking?",
+    "answer": "Xanthan gum",
+    "funFact": "It is made by the same type of bacterium that causes black rot in cabbages.",
+    "category": "Food",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "X-30",
+    "letter": "X",
+    "question": "What term describes a plant adapted to survive in very dry conditions, such as a cactus?",
+    "answer": "Xerophyte",
+    "funFact": "It comes from the Greek word for 'dry', the same root as Xerox, whose copying process was called xerography, meaning 'dry writing'.",
+    "category": "Science",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "X-31",
+    "letter": "X",
+    "question": "What is the name of Mexico's ancient hairless dog breed, named after an Aztec god?",
+    "answer": "Xoloitzcuintli",
+    "funFact": "Pixar's 2017 film 'Coco' features one, a scruffy dog named Dante.",
+    "category": "Animals",
+    "difficulty": "tricky"
+  },
+  {
     "id": "PIC-X-01",
     "letter": "X",
     "picture": "🩻",
@@ -6208,6 +8782,114 @@
     "answer": "Yeti",
     "funFact": "The yeti is also known as the Abominable Snowman.",
     "category": "Mythology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Y-23",
+    "letter": "Y",
+    "question": "What is the capital of Armenia?",
+    "answer": "Yerevan",
+    "funFact": "It grew from the fortress of Erebuni, founded in 782 BC, which makes the city older than Rome.",
+    "category": "Geography",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Y-24",
+    "letter": "Y",
+    "question": "What is the holiest day of the Jewish year, marked by fasting and prayers for atonement?",
+    "answer": "Yom Kippur",
+    "funFact": "In Israel, radio and television go quiet and the roads empty so completely that children cycle along the motorways.",
+    "category": "Religion",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Y-25",
+    "letter": "Y",
+    "question": "Which Japanese artist is famous for her polka dots and 'Infinity Mirror Rooms'?",
+    "answer": "Yayoi Kusama",
+    "funFact": "Since 1977 she has lived by choice in a psychiatric hospital in Tokyo, working each day in a studio nearby.",
+    "category": "Art",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Y-26",
+    "letter": "Y",
+    "question": "Which cellist, born in Paris to Chinese parents, has won many Grammy Awards and played at Barack Obama's 2009 inauguration?",
+    "answer": "Yo-Yo Ma",
+    "funFact": "At that freezing inauguration, the audience actually heard a recording, because the cold could have put the instruments out of tune.",
+    "category": "Music",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Y-27",
+    "letter": "Y",
+    "question": "In which Crimean resort did Churchill, Roosevelt and Stalin meet in February 1945 to plan post-war Europe?",
+    "answer": "Yalta",
+    "funFact": "The leaders met in the Livadia Palace, once a summer residence of the Russian tsars.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Y-28",
+    "letter": "Y",
+    "question": "Which Japanese company, founded in 1887 to make reed organs, now makes both pianos and motorcycles?",
+    "answer": "Yamaha",
+    "funFact": "Its logo of three crossed tuning forks is a reminder of its musical origins.",
+    "category": "Business",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Y-29",
+    "letter": "Y",
+    "question": "On which Mexican peninsula is the buried Chicxulub crater, linked to the extinction of the dinosaurs?",
+    "answer": "Yucatán",
+    "funFact": "A ring of natural sinkholes called cenotes traces the edge of the buried crater.",
+    "category": "Geography",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Y-30",
+    "letter": "Y",
+    "question": "In Norse mythology, what is the name of the immense ash tree that connects the nine worlds?",
+    "answer": "Yggdrasil",
+    "funFact": "A dragon gnaws at its roots, while a squirrel called Ratatoskr runs up and down carrying insults between the dragon and an eagle at the top.",
+    "category": "Mythology",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Y-31",
+    "letter": "Y",
+    "question": "Which author of 'Snow Country' became the first Japanese writer to win the Nobel Prize in Literature?",
+    "answer": "Yasunari Kawabata",
+    "funFact": "He won in 1968 and was a mentor to the younger novelist Yukio Mishima.",
+    "category": "Literature",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Y-32",
+    "letter": "Y",
+    "question": "Which element, atomic number 39, takes its name from a Swedish village that also gave its name to three other elements?",
+    "answer": "Yttrium",
+    "funFact": "Ytterbium, terbium and erbium are also named after the village of Ytterby, whose quarry produced several new minerals.",
+    "category": "Science",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Y-33",
+    "letter": "Y",
+    "question": "Which tart, fragrant East Asian citrus fruit is used in Japanese ponzu sauce?",
+    "answer": "Yuzu",
+    "funFact": "On the winter solstice, many people in Japan take baths with whole fruits floating in the water, said to ward off colds.",
+    "category": "Food",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Y-34",
+    "letter": "Y",
+    "question": "What title is given to the highest rank in professional sumo wrestling?",
+    "answer": "Yokozuna",
+    "funFact": "A wrestler of this rank can never be demoted; if his results decline, he is expected to retire.",
+    "category": "Sport",
     "difficulty": "tricky"
   },
   {
@@ -6456,6 +9138,114 @@
     "answer": "ZIP code",
     "funFact": "ZIP stands for Zone Improvement Plan.",
     "category": "Everyday life",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Z-23",
+    "letter": "Z",
+    "question": "What name is given to the stepped temple towers of ancient Mesopotamia?",
+    "answer": "Ziggurat",
+    "funFact": "Many scholars think the great tower at Babylon, called Etemenanki, inspired the biblical story of the Tower of Babel.",
+    "category": "History",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Z-24",
+    "letter": "Z",
+    "question": "Which British author wrote the acclaimed debut novel 'White Teeth' in 2000?",
+    "answer": "Zadie Smith",
+    "funFact": "She sold the novel to a publisher on the strength of its opening chapters while still a student at Cambridge.",
+    "category": "Literature",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Z-25",
+    "letter": "Z",
+    "question": "What name is given to the rigid airships pioneered by a German count, the most famous of which was the Hindenburg?",
+    "answer": "Zeppelin",
+    "funFact": "The band Led Zeppelin got its name from a joke that the group would go down like a lead balloon.",
+    "category": "Technology",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Z-26",
+    "letter": "Z",
+    "question": "What name is given to the point in the sky directly above an observer?",
+    "answer": "Zenith",
+    "funFact": "The opposite point, directly below, is the nadir, and both words came into English from Arabic astronomy.",
+    "category": "Space",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Z-27",
+    "letter": "Z",
+    "question": "Which ancient Greek philosopher posed the paradox of Achilles and the tortoise?",
+    "answer": "Zeno",
+    "funFact": "None of his own writings survive; we know his paradoxes mainly because Aristotle wrote about them in order to refute them.",
+    "category": "Mathematics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Z-28",
+    "letter": "Z",
+    "question": "Which mosquito-borne virus, named after a forest in Uganda, caused an epidemic in Brazil in 2015 and 2016 linked to birth defects?",
+    "answer": "Zika",
+    "funFact": "It was first identified in 1947 in a rhesus monkey living in that forest.",
+    "category": "Health",
+    "difficulty": "medium"
+  },
+  {
+    "id": "Z-29",
+    "letter": "Z",
+    "question": "Which ancient Persian religion centres on the god Ahura Mazda, and is followed in India by the Parsis?",
+    "answer": "Zoroastrianism",
+    "funFact": "Its followers traditionally placed their dead on 'Towers of Silence' for vultures, so as not to pollute earth or fire.",
+    "category": "Religion",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Z-30",
+    "letter": "Z",
+    "question": "What is the highest mountain in Germany?",
+    "answer": "Zugspitze",
+    "funFact": "At about 2,962 metres, its summit lies right on the border with Austria, and it holds some of Germany's last small glaciers.",
+    "category": "Geography",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Z-31",
+    "letter": "Z",
+    "question": "Which Ming dynasty admiral led seven huge treasure-fleet voyages across the Indian Ocean in the early 15th century?",
+    "answer": "Zheng He",
+    "funFact": "One of his voyages brought a giraffe back to the Chinese court, where it was hailed as a mythical qilin.",
+    "category": "History",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Z-32",
+    "letter": "Z",
+    "question": "Which Brazilian playmaker, nicknamed the 'White Pelé', starred at the 1982 World Cup?",
+    "answer": "Zico",
+    "funFact": "He later helped build the Kashima Antlers club in Japan and went on to coach Japan's national team.",
+    "category": "Football",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Z-33",
+    "letter": "Z",
+    "question": "Which metallic element, named after a gemstone, is used to encase nuclear fuel rods because it barely absorbs neutrons?",
+    "answer": "Zirconium",
+    "funFact": "Cubic zirconia, the popular cheap substitute for diamond, is a crystal form of its oxide.",
+    "category": "Science",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "Z-34",
+    "letter": "Z",
+    "question": "Which flat stringed instrument played the famous theme of the 1949 film 'The Third Man'?",
+    "answer": "Zither",
+    "funFact": "Director Carol Reed heard Anton Karas playing it in a Vienna wine tavern and hired him; the theme became a worldwide hit.",
+    "category": "Music",
     "difficulty": "tricky"
   },
   {

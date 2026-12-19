@@ -26,6 +26,10 @@ const FILES = [
   "data/questions-g-l.js",
   "data/questions-m-r.js",
   "data/questions-s-z.js",
+  "data/global-a-f.js",
+  "data/global-g-l.js",
+  "data/global-m-r.js",
+  "data/global-s-z.js",
   "data/pictures.js"
 ];
 const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");

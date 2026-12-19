@@ -126,9 +126,9 @@
     stopCountdownLoop();
     screenEl.innerHTML = "";
     var inGame = state.screen !== "setup";
-    topbar.hidden = !inGame;
     document.body.dataset.screen = state.screen;
     if (inGame) renderTopbar();
+    else topbarProgress.innerHTML = "";
 
     var view = { setup: viewSetup, question: viewQuestion, countdown: viewCountdown, final: viewFinal }[state.screen]();
     screenEl.appendChild(view);
@@ -798,6 +798,26 @@
       setPaused(false);
     }
   }
+
+  // Full screen, for a TV or projector. Browsers allow it only from a tap,
+  // and some frames refuse it, so the button hides where it can't work.
+  var fullBtn = document.getElementById("btn-full");
+  var root = document.documentElement;
+  var canFull = !!(root.requestFullscreen && document.fullscreenEnabled !== false);
+  fullBtn.hidden = !canFull;
+  function syncFull() {
+    var on = !!document.fullscreenElement;
+    fullBtn.textContent = on ? "Exit full screen" : "Full screen";
+    fullBtn.setAttribute("aria-pressed", on ? "true" : "false");
+  }
+  fullBtn.addEventListener("click", function () {
+    var p = document.fullscreenElement ? document.exitFullscreen() : root.requestFullscreen({ navigationUI: "hide" });
+    if (p && p.catch)
+      p.catch(function () {
+        fullBtn.hidden = true;
+      });
+  });
+  document.addEventListener("fullscreenchange", syncFull);
 
   document.getElementById("btn-scores").addEventListener("click", function () {
     var list = document.getElementById("scores-list");
