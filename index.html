@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1e1452">
+  <meta name="description" content="A party trivia game for one shared screen. Pick a letter; every answer starts with it.">
+  <title>Letter Trivia</title>
+  <link rel="stylesheet" href="css/font.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="topbar" id="topbar" hidden>
+      <span class="topbar-title">Letter Trivia</span>
+      <span class="topbar-progress" id="topbar-progress"></span>
+      <div class="topbar-actions">
+        <button type="button" class="chip-btn" id="btn-scores" aria-expanded="false" aria-controls="scores-panel">Scores</button>
+        <button type="button" class="chip-btn chip-btn--quiet" id="btn-quit">Quit</button>
+      </div>
+    </header>
+
+    <main class="screen" id="screen" tabindex="-1"></main>
+
+    <aside class="dock" id="music-dock" data-state="idle" aria-label="Asake background music">
+      <div class="dock-video">
+        <button type="button" class="dock-start">Play Asake</button>
+      </div>
+      <div class="dock-body">
+        <p class="dock-track" aria-live="polite"></p>
+        <p class="dock-status" hidden></p>
+        <div class="dock-controls">
+          <button type="button" class="dock-btn dock-play" aria-label="Play music"></button>
+          <button type="button" class="dock-btn dock-next" aria-label="Next track"></button>
+          <button type="button" class="dock-btn dock-mute" aria-label="Mute music"></button>
+          <button type="button" class="dock-btn dock-collapse" aria-label="Shrink music player"></button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="panel" id="scores-panel" hidden>
+    <div class="panel-card" role="dialog" aria-modal="true" aria-labelledby="scores-title">
+      <h2 id="scores-title">Scores</h2>
+      <ol class="scorelist" id="scores-list"></ol>
+      <button type="button" class="btn btn--primary" id="btn-scores-close">Back to the game</button>
+    </div>
+  </div>
+
+  <div class="panel" id="confirm-panel" hidden>
+    <div class="panel-card" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+      <h2 id="confirm-title">Leave this game?</h2>
+      <p id="confirm-text">The scores from this game will be lost.</p>
+      <div class="panel-actions">
+        <button type="button" class="btn btn--primary" id="btn-keep">Keep playing</button>
+        <button type="button" class="btn" id="btn-restart">Restart with new questions</button>
+        <button type="button" class="btn btn--danger" id="btn-quit-confirm">Quit to setup</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/bank.js"></script>
+  <script src="data/questions-a-f.js"></script>
+  <script src="data/questions-g-l.js"></script>
+  <script src="data/questions-m-r.js"></script>
+  <script src="data/questions-s-z.js"></script>
+  <script src="data/pictures.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
