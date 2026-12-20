@@ -1,0 +1,17 @@
+{
+  "name": "letter-trivia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A party trivia game for one shared screen. Pick a letter; every answer starts with it.",
+  "scripts": {
+    "validate": "node scripts/validate-bank.js",
+    "test": "node --test tests/*.test.js",
+    "playtest": "node scripts/playtest.js",
+    "check": "npm run validate && npm test && npm run playtest",
+    "font": "node scripts/embed-font.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  },
+  "license": "UNLICENSED"
+}
