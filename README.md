@@ -22,25 +22,29 @@ Keyboard shortcuts for the host:
 - P: pause or resume
 - Esc: close a panel
 
-### Picture rounds
+### Photo rounds
 
-About one question in five is a picture round, where emoji make up a picture puzzle (🔥 + 🦊 = Firefox). You can switch them off on the setup screen.
+In about one round in six, a real photograph fills the screen: a landmark, a painting, a historical figure, an animal, a city or a flag. The room names what it shows, and the answer still starts with the game's letter. After the reveal, a line credits the photographer and the licence. You can switch photo rounds off on the setup screen.
+
+The photos are freely licensed images from Wikimedia Commons, saved in `images/` so the game works offline. `images/CREDITS.md` lists every photo with its author, licence and source page.
 
 ## The question bank
 
-- 891 questions across all 26 letters, with at least 31 per letter, including Q, X and Z, plus 128 picture rounds.
-- Over 80% are universal general knowledge from around the world (science, geography, history, literature, art, music, film, sport, technology, mythology, food). The rest are about Nigeria and Africa. The harder global questions are in `data/global-*.js`.
+- 1,142 questions across all 26 letters, with at least 41 per letter, including Q, X and Z, plus the photo rounds.
+- About 84% are universal general knowledge from around the world (science, geography, history, literature, art, music, film, sport, technology, economics, philosophy, mythology, food). The rest are about Nigeria and Africa.
 - Every game is mixed: about a fifth Nigeria or Africa, and the rest global.
-- Questions are pitched at university graduates: not trivia-night easy, not pub-quiz-champion hard. The level was benchmarked against the FunTrivia Nigeria quizzes.
-- Each question is tagged **warm-up**, **medium** or **tricky**. A game is about 20% warm-up, 40% medium and 40% tricky, in that order.
+- Questions are pitched hard, at university graduates: the top tier is a strong pub quiz's final round (Akhmatova's 'Requiem', the Nash equilibrium, Xuanzang's pilgrimage).
+- Each question is tagged **warm-up**, **medium** or **tricky**. A game is about 15% warm-up, 40% medium and 45% tricky, in that order. The hardest tier is in `data/hard-*.js`.
 - Within a game there are no repeated questions or answers. The next game on the same letter uses the least recently played questions first.
 
-Questions live in `data/questions-*.js` and `data/global-*.js`, and picture rounds in `data/pictures.js`. Each row is:
+Questions live in `data/questions-*.js`, `data/global-*.js` and `data/hard-*.js`. Each row is:
 
 ```js
 // [difficulty W|M|T, category, question, answer, fun fact]
-["M", "Science", "Which gas do plants take in from the air to make food?", "Carbon dioxide", "..."]
+["T", "Mathematics", "What name is given to a situation in a game where no player can do better by changing only their own strategy?", "Nash equilibrium", "..."]
 ```
+
+Photo rounds live in `data/photos.js`, which `scripts/build-photos.py` writes from manifests of Commons files. Firecrawl reads each file's Commons page, and `scripts/commons-meta.py` takes the licence and author from it. The script then downloads the images one at a time.
 
 After editing, run the checker:
 
@@ -48,7 +52,7 @@ After editing, run the checker:
 npm run validate
 ```
 
-It fails if any letter has fewer than 20 questions or an answer doesn't start with its letter. It also fails on a missing field, a fun fact longer than two sentences, a duplicate question or answer, or a letter that can't fill a 20-question game across all three difficulty levels. It warns when a question might give its answer away. It also writes `data/question-bank.json`, which has every question in the brief's format (`letter`, `question`, `answer`, `funFact`, `category`, `difficulty`).
+It fails if any letter has fewer than 20 questions, an answer doesn't start with its letter, or a photo round's image file is missing. It also fails on a missing field, a fun fact longer than two sentences, a duplicate question or answer, or a letter that can't fill a 20-question game across all three difficulty levels. It warns when a question might give its answer away. It also writes `data/question-bank.json`, which has every question in the brief's format (`letter`, `question`, `answer`, `funFact`, `category`, `difficulty`).
 
 ## Development
 

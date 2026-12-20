@@ -16,7 +16,7 @@ function loadBank() {
   const sandbox = {};
   sandbox.window = sandbox;
   vm.createContext(sandbox);
-  for (const f of ["js/bank.js", "data/questions-a-f.js", "data/questions-g-l.js", "data/questions-m-r.js", "data/questions-s-z.js", "data/global-a-f.js", "data/global-g-l.js", "data/global-m-r.js", "data/global-s-z.js", "data/pictures.js"]) {
+  for (const f of ["js/bank.js", "data/questions-a-f.js", "data/questions-g-l.js", "data/questions-m-r.js", "data/questions-s-z.js", "data/global-a-f.js", "data/global-g-l.js", "data/global-m-r.js", "data/global-s-z.js", "data/hard-a-f.js", "data/hard-g-l.js", "data/hard-m-r.js", "data/hard-s-v.js", "data/hard-w-z.js", "data/photos.js"]) {
     vm.runInContext(fs.readFileSync(path.join(ROOT, f), "utf8"), sandbox, { filename: f });
   }
   return { bank: sandbox.LT_BANK, pictures: sandbox.LT_PICTURES };
@@ -60,6 +60,10 @@ test("text questions escalate from warm-up to tricky", () => {
     const sorted = tiers.slice().sort((a, b) => a - b);
     assert.deepEqual(tiers, sorted, letter);
     assert.ok(tiers.includes(0) && tiers.includes(2), `${letter} has warm-up and tricky`);
+    // Mostly hard: the hardest tier is the biggest share of every game.
+    const count = (t) => tiers.filter((x) => x === t).length;
+    assert.ok(count(2) > count(1) && count(2) > count(0), `${letter}: tricky is not the biggest tier`);
+    assert.ok(count(0) <= 3, `${letter}: too many warm-ups (${count(0)})`);
   }
 });
 
@@ -73,10 +77,10 @@ test("each game mixes universal and Nigeria/Africa questions", () => {
   }
 });
 
-test("picture rounds are about a fifth of the game and spread out", () => {
+test("picture rounds are about a sixth of the game and spread out", () => {
   const qs = Logic.pickQuestions(bank, pictures, { letter: "C", length: 20, includePictures: true, usage: {}, random: seeded(5) });
   const positions = qs.map((q, i) => (q.category === "Picture" ? i : -1)).filter((i) => i >= 0);
-  assert.equal(positions.length, 4);
+  assert.equal(positions.length, 3);
   for (let i = 1; i < positions.length; i++) assert.ok(positions[i] - positions[i - 1] >= 2, "pictures bunched together");
   const ten = Logic.pickQuestions(bank, pictures, { letter: "C", length: 10, includePictures: true, usage: {}, random: seeded(5) });
   assert.equal(ten.filter((q) => q.category === "Picture").length, 2);
@@ -102,7 +106,7 @@ test("back-to-back 20-question games repeat as little as the bank allows", () =>
     const second = Logic.pickQuestions(bank, pictures, { letter, length: 20, includePictures: true, usage, random });
     const firstIds = new Set(first.map((q) => q.id));
     const repeats = second.filter((q) => firstIds.has(q.id)).length;
-    const distinct = new Set([...bank[letter], ...pictures[letter]].map((q) => Logic.fold(q.answer))).size;
+    const distinct = new Set([...bank[letter], ...(pictures[letter] || [])].map((q) => Logic.fold(q.answer))).size;
     const unused = distinct - 20;
     // Every question not used in game one should come back in game two.
     assert.ok(20 - repeats >= Math.min(20, unused) - 2, `${letter}: ${repeats} repeats with ${unused} unused`);

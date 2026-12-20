@@ -178,15 +178,24 @@ async function run(viewport, label) {
   s = await appState(page);
   check(s.total === 20 && s.ids.every((id) => id.includes("Z-")), "20 questions, all on Z");
   let sawPicture = false;
+  let shotPhoto = false;
   for (let i = 0; i < 20; i++) {
-    if ((await page.locator(".picture").count()) > 0) {
+    if ((await page.locator(".photo img").count()) > 0) {
       sawPicture = true;
-      if (label === "desktop") await shot(page, `${label}-6-picture`);
+      const img = page.locator(".photo img");
+      await img.evaluate((el) => (el.complete ? null : new Promise((r) => el.addEventListener("load", r, { once: true }))));
+      const box = await img.evaluate((el) => ({ w: el.naturalWidth, h: el.getBoundingClientRect().height, vh: innerHeight }));
+      check(box.w > 0, `photo ${i + 1} loads`);
+      check(box.h >= box.vh * 0.2, `photo ${i + 1} is big on screen (${Math.round(box.h)}px of ${box.vh})`);
+      if (label === "desktop" && !shotPhoto) {
+        shotPhoto = true;
+        await shot(page, `${label}-6-photo`);
+      }
     }
     await playQuestion(page, i % 3 === 0 ? "Chidi" : "nobody");
     if (i < 19) await page.click("#btn-next");
   }
-  check(sawPicture, "picture rounds appear in a 20-question game");
+  check(sawPicture, "photo rounds appear in a 20-question game");
   check((await page.locator(".final-title").innerText()).includes("Chidi"), "single winner named");
 
   // ----- restart from the confirm panel -----

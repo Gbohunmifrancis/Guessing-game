@@ -12,7 +12,8 @@
  *   - no question is duplicated, and no answer is repeated within a letter
  *   - the answer does not appear inside its own question
  *   - each letter can fill a 20-question game with all three difficulty tiers
- *   - picture rounds: same letter, field and duplicate checks, plus a picture
+ *   - photo rounds: same letter, field and duplicate checks, plus an image
+ *     file that exists and a credit line
  */
 "use strict";
 const fs = require("fs");
@@ -30,7 +31,12 @@ const FILES = [
   "data/global-g-l.js",
   "data/global-m-r.js",
   "data/global-s-z.js",
-  "data/pictures.js"
+  "data/hard-a-f.js",
+  "data/hard-g-l.js",
+  "data/hard-m-r.js",
+  "data/hard-s-v.js",
+  "data/hard-w-z.js",
+  "data/photos.js"
 ];
 const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 const DIFFICULTIES = ["warm-up", "medium", "tricky"];
@@ -115,21 +121,21 @@ function main() {
     }
   }
 
-  // Picture rounds are extra; they do not count towards the 20 per letter.
+  // Photo rounds are extra; they do not count towards the 20 per letter.
   const allPictures = [];
   for (const letter of LETTERS) {
     const answers = new Set();
     for (const q of pictures[letter] || []) {
       const where = `${q.id} (${q.answer})`;
-      for (const key of ["picture", "question", "answer", "funFact", "difficulty"]) {
+      for (const key of ["image", "credit", "question", "answer", "funFact", "difficulty"]) {
         if (!q[key] || !String(q[key]).trim()) errors.push(`${where}: missing ${key}`);
       }
+      if (q.image && !fs.existsSync(path.join(ROOT, q.image))) errors.push(`${where}: image file ${q.image} is missing`);
       if (q.letter !== letter) errors.push(`${where}: filed under ${letter} but tagged ${q.letter}`);
       if (!DIFFICULTIES.includes(q.difficulty)) errors.push(`${where}: bad difficulty "${q.difficulty}"`);
       if (fold(q.answer).replace(/^[^a-z0-9]+/, "").charAt(0) !== letter.toLowerCase()) {
         errors.push(`${where}: answer does not start with ${letter}`);
       }
-      if (/[A-Za-z]/.test(q.picture)) errors.push(`${where}: picture contains letters`);
       if (sentenceCount(q.funFact) > 2) errors.push(`${where}: fun fact has more than 2 sentences`);
       const ans = fold(q.answer);
       if (answers.has(ans)) errors.push(`${where}: picture answer repeated within ${letter}`);
@@ -152,7 +158,7 @@ function main() {
       `Nigeria/Africa: ${regional} (${pct(regional, all.length)}), of which Nigeria: ${nigeria} (${pct(nigeria, all.length)})`
   );
   console.log(
-    `Picture rounds: ${allPictures.length} (` +
+    `Photo rounds: ${allPictures.length} (` +
       LETTERS.map((l) => `${l}${(pictures[l] || []).length}`).join(" ") +
       ")"
   );

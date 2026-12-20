@@ -8,7 +8,7 @@
   // Categories that are about Nigeria or Africa. Everything else is universal.
   var REGIONAL = { Nigeria: 1, Nollywood: 1, Afrobeats: 1, Africa: 1 };
   var REGIONAL_SHARE = 0.2; // about a fifth Nigeria/Africa per game, the rest global
-  var PICTURE_SHARE = 0.2; // 2 picture rounds in 10, 4 in 20
+  var PICTURE_SHARE = 0.15; // 2 picture rounds in 10, 3 in 20
   var TIER_ORDER = ["warm-up", "medium", "tricky"];
 
   function isRegional(q) {
@@ -77,8 +77,9 @@
     );
 
     var targets = {
-      "warm-up": Math.round(textCount * 0.2),
-      tricky: Math.round(textCount * 0.4)
+      // Mostly hard: a short warm-up, then medium, then the hardest tier.
+      "warm-up": Math.round(textCount * 0.15),
+      tricky: Math.round(textCount * 0.45)
     };
     targets.medium = textCount - targets["warm-up"] - targets.tricky;
 

@@ -687,6 +687,35 @@ body[data-screen="setup"] .topbar-title {
   letter-spacing: 0;
 }
 
+/* A photo round: the photo is the clue, so it takes as much room as the
+   window allows, and shrinks after the reveal to make room for the answer. */
+.photo {
+  margin: 0;
+  max-width: 100%;
+}
+
+.photo img {
+  display: block;
+  max-width: min(100%, 72rem);
+  max-height: 54vh;
+  width: auto;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 0 0 3px var(--sun);
+  background: var(--ink-2);
+}
+
+.is-revealed .photo img {
+  max-height: 30vh;
+}
+
+.photo-credit {
+  color: var(--mist);
+  font-size: 0.85rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
 .question {
   max-width: 26ch;
   font-size: clamp(1.8rem, min(1rem + 3.2vw, 7vh), 5.5rem);
@@ -1277,6 +1306,12 @@ body[data-screen="setup"] .topbar-title {
   }
   .is-revealed .question {
     font-size: clamp(1.05rem, 0.7rem + 1vw, 1.5rem);
+  }
+  .photo img {
+    max-height: 48vh;
+  }
+  .is-revealed .photo img {
+    max-height: 24vh;
   }
   .answer {
     gap: 0.3rem;

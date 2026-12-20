@@ -263,7 +263,7 @@
           });
         })
       ),
-      toggle("toggle-pictures", "Picture rounds", "Guess what the picture shows", state.pictures, function (on) {
+      toggle("toggle-pictures", "Photo rounds", "Name the landmark, painting, person or place in a real photo", state.pictures, function (on) {
         state.pictures = on;
         save();
       })
@@ -421,8 +421,11 @@
       "div",
       { class: "stage-body" },
       progress,
-      isPicture ? h("p", { class: "q-kind", text: "Picture round" }) : null,
-      isPicture ? h("p", { class: "picture", role: "img", "aria-label": "Picture clue" }, q.picture) : null,
+      isPicture ? h("p", { class: "q-kind", text: "Photo round" }) : null,
+      isPicture && q.image
+        ? h("figure", { class: "photo" }, h("img", { src: q.image, alt: "Photo clue", decoding: "async" }))
+        : null,
+      isPicture && !q.image ? h("p", { class: "picture", role: "img", "aria-label": "Picture clue" }, q.picture) : null,
       h("h1", { class: "question" + (isPicture ? " question--picture" : ""), text: q.question })
     );
 
@@ -437,7 +440,8 @@
           { class: "answer", "aria-live": "polite" },
           h("p", { class: "answer-text", text: q.answer }),
           h("p", { class: "funfact", text: q.funFact }),
-          isPicture ? null : h("p", { class: "answer-cat", text: q.category })
+          isPicture ? null : h("p", { class: "answer-cat", text: q.category }),
+          q.credit ? h("p", { class: "photo-credit", text: "Photo: " + q.credit }) : null
         )
       );
       body.appendChild(viewScoring());
@@ -445,7 +449,7 @@
 
     return h(
       "section",
-      { class: "stage" + (state.revealed ? " is-revealed" : "") },
+      { class: "stage" + (state.revealed ? " is-revealed" : "") + (isPicture && q.image ? " stage--photo" : "") },
       h("div", { class: "stage-letter" }, h("span", { class: "tile tile--hero", "aria-label": "Letter " + state.letter }, state.letter)),
       body,
       scoreStrip()
@@ -749,6 +753,10 @@
       length: state.length,
       includePictures: state.pictures,
       usage: state.usage
+    });
+    // Start loading this game's photos now, so each is ready when its round comes.
+    state.questions.forEach(function (q) {
+      if (q.image) new Image().src = q.image;
     });
     state.index = 0;
     state.revealed = false;
