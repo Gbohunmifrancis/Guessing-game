@@ -414,6 +414,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-A-01",
+    "letter": "A",
+    "image": "images/A-01.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Alhambra",
+    "funFact": "Its name comes from the Arabic for 'the red one', after its reddish walls. It was the last great palace of Muslim Spain before Granada fell in 1492.",
+    "credit": "Benjamin Smith, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-A-02",
+    "letter": "A",
+    "image": "images/A-02.jpg",
+    "question": "Which animal is this?",
+    "answer": "Axolotl",
+    "funFact": "This Mexican salamander keeps its feathery larval gills for life and can regrow lost limbs and even parts of its spinal cord. In the wild it survives only around Xochimilco.",
+    "credit": "LoKiLeCh, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-A-03",
+    "letter": "A",
+    "image": "images/A-03.jpg",
+    "question": "Which ancient Ethiopian city is this?",
+    "answer": "Aksum",
+    "funFact": "This 24-metre, 160-tonne stele was carried off to Rome by Mussolini's troops in 1937 and only returned to Ethiopia in 2005.",
+    "credit": "Ondřej Žváček, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-A-04",
+    "letter": "A",
+    "image": "images/A-04.jpg",
+    "question": "Who painted this?",
+    "answer": "Arnold Böcklin",
+    "funFact": "He painted five versions of this eerie island scene. Hitler owned one, and Rachmaninoff wrote a symphonic poem inspired by a print of it.",
+    "credit": "Arnold Böcklin, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-A-05",
+    "letter": "A",
+    "image": "images/A-05.jpg",
+    "question": "Who is this?",
+    "answer": "Ada Lovelace",
+    "funFact": "Lord Byron's only legitimate child. In 1843 she published what is often called the first computer program, for Charles Babbage's never-built Analytical Engine.",
+    "credit": "Alfred Edward Chalon, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-A-06",
+    "letter": "A",
+    "image": "images/A-06.jpg",
+    "question": "Which city is this?",
+    "answer": "Antigua Guatemala",
+    "funFact": "Once the capital of Spanish Central America, it was largely abandoned after the 1773 earthquakes, and the capital moved to what is now Guatemala City.",
+    "credit": "Juan Francisco, CC BY-SA 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "B-01",
     "letter": "B",
     "question": "Which Nigerian state has Yenagoa as its capital?",
@@ -807,6 +873,72 @@
     "answer": "Bantu",
     "funFact": "The name comes from a word meaning 'people' in many of these languages, such as 'abantu' in Zulu.",
     "category": "Africa",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-B-01",
+    "letter": "B",
+    "image": "images/B-01.jpg",
+    "question": "Which ancient city is this?",
+    "answer": "Bagan",
+    "funFact": "Between the 11th and 13th centuries its kings built over 10,000 Buddhist temples and pagodas on this plain in Myanmar; more than 2,000 still stand.",
+    "credit": "Corto Maltese 1999, CC BY 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-B-02",
+    "letter": "B",
+    "image": "images/B-02.jpg",
+    "question": "Which bird is this?",
+    "answer": "Blue-footed booby",
+    "funFact": "Males court females with a high-stepping dance to show off their feet: the bluer, the healthier. 'Booby' comes from the Spanish bobo, meaning fool.",
+    "credit": "Diego Delso (1974–), CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-B-03",
+    "letter": "B",
+    "image": "images/B-03.jpg",
+    "question": "This brass plaque belongs to which famous group of Nigerian artworks?",
+    "answer": "Benin Bronzes",
+    "funFact": "British troops looted thousands of them from Benin City in 1897. Despite the name, most are made of brass, not bronze.",
+    "credit": "Michel wal, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-B-04",
+    "letter": "B",
+    "image": "images/B-04.jpg",
+    "question": "Who painted this?",
+    "answer": "Botticelli",
+    "funFact": "The wasps buzzing by the sleeping god's head may be a pun on the Vespucci family, who may have commissioned it: vespa is Italian for wasp.",
+    "credit": "Sandro Botticelli, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-B-05",
+    "letter": "B",
+    "image": "images/B-05.jpg",
+    "question": "Who is this?",
+    "answer": "Blaise Pascal",
+    "funFact": "At 19 he built one of the first mechanical calculators, the Pascaline, to help his tax-collector father with his sums.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-B-06",
+    "letter": "B",
+    "image": "images/B-06.jpg",
+    "question": "Which city is this?",
+    "answer": "Bukhara",
+    "funFact": "Legend says the 47-metre Kalyan Minaret so impressed Genghis Khan that he spared it while destroying most of the city in 1220.",
+    "credit": "Euyasik, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
     "difficulty": "tricky"
   },
   {
@@ -1215,6 +1347,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-C-01",
+    "letter": "C",
+    "image": "images/C-01.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Chichén Itzá",
+    "funFact": "At the spring and autumn equinoxes, the late sun casts a 'serpent' of light down the stairs of El Castillo. Its four stairways plus the top platform make 365 steps.",
+    "credit": "Daniel Schwen, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-C-02",
+    "letter": "C",
+    "image": "images/C-02.jpg",
+    "question": "Which Moroccan town is this?",
+    "answer": "Chefchaouen",
+    "funFact": "Its old town in the Rif Mountains is painted in every shade of blue. Founded in 1471, it was almost closed to outsiders until Spanish troops arrived in 1920.",
+    "credit": "Badr Rachadi, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-C-03",
+    "letter": "C",
+    "image": "images/C-03.jpg",
+    "question": "Which bird is this?",
+    "answer": "Cassowary",
+    "funFact": "Often called the world's most dangerous bird, it can kick with a dagger-like inner claw about 12 cm long and run at up to 50 km/h through rainforest.",
+    "credit": "Summerdrought, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-C-04",
+    "letter": "C",
+    "image": "images/C-04.jpg",
+    "question": "Who painted this?",
+    "answer": "Caravaggio",
+    "funFact": "Painted for a chapel in Rome's church of San Luigi dei Francesi, it still hangs there. Scholars still argue over which man at the table is Matthew.",
+    "credit": "Caravaggio, CC0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-C-05",
+    "letter": "C",
+    "image": "images/C-05.jpg",
+    "question": "Who is this?",
+    "answer": "Catherine the Great",
+    "funFact": "Born a minor German princess, Sophie of Anhalt-Zerbst, she seized the Russian throne from her own husband, Peter III, in 1762 and ruled for 34 years.",
+    "credit": "After Alexander Roslin, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-C-06",
+    "letter": "C",
+    "image": "images/C-06.jpg",
+    "question": "Which city is this?",
+    "answer": "Cusco",
+    "funFact": "The old Inca capital. Spanish colonists built churches straight on top of Inca stonework, which has survived earthquakes that toppled the newer buildings.",
+    "credit": "Diego Delso (1974–), CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "D-01",
     "letter": "D",
     "question": "Which Ivorian striker scored Chelsea's equaliser and winning penalty in the 2012 Champions League final?",
@@ -1608,6 +1806,72 @@
     "answer": "Durbar",
     "funFact": "In Hausa it is called Hawan Sallah. The English name comes from the Persian 'darbar', a ruler's court, by way of British India.",
     "category": "Nigeria",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-D-01",
+    "letter": "D",
+    "image": "images/D-01.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Dome of the Rock",
+    "funFact": "Completed around 691 AD, it is the oldest surviving major Islamic monument. King Hussein of Jordan sold a London house to help pay for regilding its dome in the 1990s.",
+    "credit": "Ludvig14, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-D-02",
+    "letter": "D",
+    "image": "images/D-02.jpg",
+    "question": "Which city is this?",
+    "answer": "Dubrovnik",
+    "funFact": "Its walls run for almost 2 km around the old town, and the city stood in for King's Landing in Game of Thrones.",
+    "credit": "Zysko serhii, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-D-03",
+    "letter": "D",
+    "image": "images/D-03.jpg",
+    "question": "Which animal is this?",
+    "answer": "Dugong",
+    "funFact": "A cousin of the manatee and, more distantly, the elephant. Sailors' sightings of dugongs and manatees may have inspired mermaid legends.",
+    "credit": "Gejuni, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-D-04",
+    "letter": "D",
+    "image": "images/D-04.jpg",
+    "question": "Who painted this?",
+    "answer": "Diego Velázquez",
+    "funFact": "He painted it in Seville in his early twenties. It was among the Spanish royal paintings that the Duke of Wellington captured from Joseph Bonaparte in 1813.",
+    "credit": "Diego Velázquez, CC0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-D-05",
+    "letter": "D",
+    "image": "images/D-05.jpg",
+    "question": "Who is this?",
+    "answer": "Dmitri Mendeleev",
+    "funFact": "He published his periodic table in 1869, leaving gaps for unknown elements and predicting their properties. Gallium, scandium and germanium soon filled three of them.",
+    "credit": "Unknown author, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-D-06",
+    "letter": "D",
+    "image": "images/D-06.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Djenné (Great Mosque)",
+    "funFact": "The world's largest mud-brick building. Each year the townspeople hold a festival to replaster it with fresh mud before the rains.",
+    "credit": "Ruud Zwart, CC BY-SA 2.5, Wikimedia Commons",
+    "category": "Picture",
     "difficulty": "tricky"
   },
   {
@@ -2007,6 +2271,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-E-01",
+    "letter": "E",
+    "image": "images/E-01.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Ellora (Kailasa Temple)",
+    "funFact": "Carved from the top down out of a single basalt cliff in the 8th century; the builders removed an estimated 200,000 tonnes of rock.",
+    "credit": "Rohit14400, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-E-02",
+    "letter": "E",
+    "image": "images/E-02.jpg",
+    "question": "Who painted this?",
+    "answer": "El Greco",
+    "funFact": "One of the first pure landscapes in Spanish art. The Greek-born painter, Doménikos Theotokópoulos, moved Toledo's buildings around for drama.",
+    "credit": "El Greco, CC0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-E-03",
+    "letter": "E",
+    "image": "images/E-03.jpg",
+    "question": "Which animal is this?",
+    "answer": "Echidna",
+    "funFact": "One of only five living mammal species that lay eggs. It has no teeth and catches ants and termites with a long sticky tongue.",
+    "credit": "Krigore, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-E-04",
+    "letter": "E",
+    "image": "images/E-04.jpg",
+    "question": "Who is this?",
+    "answer": "Erasmus",
+    "funFact": "The Dutch scholar's 1516 Greek New Testament helped fuel the Reformation, yet he remained a Catholic. Holbein painted him several times.",
+    "credit": "Hans Holbein the Younger, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-E-05",
+    "letter": "E",
+    "image": "images/E-05.jpg",
+    "question": "Which Moroccan port town is this?",
+    "answer": "Essaouira",
+    "funFact": "Its 18th-century sea ramparts were designed by the French engineer Théodore Cornut for Sultan Mohammed ben Abdallah. Orson Welles filmed scenes of Othello here.",
+    "credit": "CastlesCatalog, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-E-06",
+    "letter": "E",
+    "image": "images/E-06.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Eilean Donan",
+    "funFact": "It looks medieval, but this Scottish castle was largely rebuilt between 1912 and 1932, after Royal Navy ships blew it up in 1719 during a Jacobite rising.",
+    "credit": "Diliff, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "F-01",
     "letter": "F",
     "question": "Which Nordic country is often called the 'land of a thousand lakes'?",
@@ -2400,6 +2730,72 @@
     "answer": "Fez",
     "funFact": "Its old medina is often described as the world's largest car-free urban area, its alleys too narrow for vehicles.",
     "category": "Africa",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-F-01",
+    "letter": "F",
+    "image": "images/F-01.jpg",
+    "question": "Which shrine is this?",
+    "answer": "Fushimi Inari Taisha",
+    "funFact": "Thousands of vermilion torii gates line its mountain paths. Each was donated by a person or business, whose name is written on the back.",
+    "credit": "Basile Morin, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-F-02",
+    "letter": "F",
+    "image": "images/F-02.jpg",
+    "question": "Who is this?",
+    "answer": "Friedrich Nietzsche",
+    "funFact": "He was made a professor at Basel at just 24. In 1889 he collapsed in Turin, reputedly after throwing his arms around a horse being whipped.",
+    "credit": "Friedrich Hermann Hartmann (1822–1902), Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-F-03",
+    "letter": "F",
+    "image": "images/F-03.jpg",
+    "question": "Which city is this?",
+    "answer": "Florence",
+    "funFact": "Brunelleschi's cathedral dome, finished in 1436, is still the largest brick dome ever built. He used a herringbone brick pattern so it could rise without wooden centring.",
+    "credit": "Giorgio Galeotti, CC BY 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-F-04",
+    "letter": "F",
+    "image": "images/F-04.jpg",
+    "question": "Who painted this?",
+    "answer": "Francisco Goya",
+    "funFact": "One of 14 'Black Paintings' that Goya painted straight onto the walls of his house near Madrid. They were later moved onto canvas and now hang in the Prado.",
+    "credit": "Francisco Goya, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-F-05",
+    "letter": "F",
+    "image": "images/F-05.jpg",
+    "question": "Which animal is this?",
+    "answer": "Frilled lizard",
+    "funFact": "When threatened it flares a neck frill up to 30 cm wide and hisses; if that fails, it flees on its hind legs. It featured on Australia's old 2-cent coin.",
+    "credit": "Matt from Melbourne, Australia, CC BY 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-F-06",
+    "letter": "F",
+    "image": "images/F-06.jpg",
+    "question": "Which royal fortress is this?",
+    "answer": "Fasil Ghebbi",
+    "funFact": "This castle compound in Gondar was the seat of Ethiopia's emperors from the 1630s, blending Indian, Arab and Baroque influences.",
+    "credit": "Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
     "difficulty": "tricky"
   },
   {
@@ -2799,6 +3195,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-G-01",
+    "letter": "G",
+    "image": "images/G-01.jpg",
+    "question": "Which ancient site is this?",
+    "answer": "Göbekli Tepe",
+    "funFact": "Built around 9500 BC, about 6,000 years before Stonehenge, by hunter-gatherers who had no farming, pottery or writing.",
+    "credit": "Teomancimit, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-G-02",
+    "letter": "G",
+    "image": "images/G-02.jpg",
+    "question": "Who painted this?",
+    "answer": "Gustav Klimt",
+    "funFact": "It shows the myth of Danaë, visited by Zeus as a shower of gold. It comes from Klimt's 'Golden Phase', when he often worked real gold leaf into his paintings.",
+    "credit": "Gustav Klimt, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-G-03",
+    "letter": "G",
+    "image": "images/G-03.jpg",
+    "question": "Which bird is this?",
+    "answer": "Golden pheasant",
+    "funFact": "Native to the mountain forests of central China. Only the male has the dazzling plumage; the female is a mottled brown.",
+    "credit": "Jmhullot, CC BY 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-G-04",
+    "letter": "G",
+    "image": "images/G-04.jpg",
+    "question": "Who is this?",
+    "answer": "Giuseppe Garibaldi",
+    "funFact": "In 1860 he led about 1,000 red-shirted volunteers to conquer Sicily and Naples, helping unify Italy. Earlier he had fought for years in South America.",
+    "credit": "Fratelli Alinari, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-G-05",
+    "letter": "G",
+    "image": "images/G-05.jpg",
+    "question": "Which city is this?",
+    "answer": "Guanajuato",
+    "funFact": "This Mexican silver-mining city routes much of its traffic through tunnels under the old centre, and has a museum of naturally mummified bodies.",
+    "credit": "Carlos ZGZ, CC BY 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-G-06",
+    "letter": "G",
+    "image": "images/G-06.jpg",
+    "question": "Which African ruins are these?",
+    "answer": "Great Zimbabwe",
+    "funFact": "Its dry-stone walls, built without mortar from the 11th century on, gave the country its name: zimbabwe means 'houses of stone' in Shona.",
+    "credit": "Andrew Moore from Johannesburg, South Africa, CC BY-SA 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
     "id": "H-01",
     "letter": "H",
     "question": "Which Japanese city was the target of the first atomic bomb used in war, in August 1945?",
@@ -3192,6 +3654,72 @@
     "answer": "Harar",
     "funFact": "The French poet Arthur Rimbaud lived there as a coffee and arms trader after abandoning poetry altogether.",
     "category": "Africa",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-H-01",
+    "letter": "H",
+    "image": "images/H-01.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Hagia Sophia",
+    "funFact": "Finished in 537, it was the world's largest cathedral for nearly a thousand years. It has been a church, a mosque, a museum and, since 2020, a mosque again.",
+    "credit": "Adli Wahid, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-H-02",
+    "letter": "H",
+    "image": "images/H-02.jpg",
+    "question": "Who painted this?",
+    "answer": "Hieronymus Bosch",
+    "funFact": "In the Hell panel of this triptych, a sinner has a piece of music written on his buttocks. It has been transcribed and performed.",
+    "credit": "Hieronymus Bosch, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-H-03",
+    "letter": "H",
+    "image": "images/H-03.jpg",
+    "question": "Which natural wonder is this?",
+    "answer": "Ha Long Bay",
+    "funFact": "Its name means 'descending dragon': legend says dragons spat out jewels that became its almost 2,000 limestone islands.",
+    "credit": "Taewangkorea, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-H-04",
+    "letter": "H",
+    "image": "images/H-04.jpg",
+    "question": "Which bird is this?",
+    "answer": "Hoatzin",
+    "funFact": "Its chicks have claws on their wings for climbing back into trees. It digests leaves by fermenting them like a cow, earning it the name 'stinkbird'.",
+    "credit": "Charles J. Sharp, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-H-05",
+    "letter": "H",
+    "image": "images/H-05.jpg",
+    "question": "Who is this?",
+    "answer": "Harriet Tubman",
+    "funFact": "After escaping slavery in 1849, she went back about 13 times to lead some 70 people to freedom, and later guided an armed Union raid in the Civil War.",
+    "credit": "Powelson, Benjamin F. 1823 - 1885, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-H-06",
+    "letter": "H",
+    "image": "images/H-06.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Hassan II Mosque",
+    "funFact": "Its 210-metre minaret is among the tallest in the world, and part of the building stands on a platform over the Atlantic Ocean.",
+    "credit": "Milamber's portfolio, CC BY 2.0, Wikimedia Commons",
+    "category": "Picture",
     "difficulty": "tricky"
   },
   {
@@ -3591,6 +4119,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-I-01",
+    "letter": "I",
+    "image": "images/I-01.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Itsukushima Shrine",
+    "funFact": "Its great torii gate seems to float at high tide. Traditionally, no births or deaths were allowed on the sacred island.",
+    "credit": "redlegsfan21, CC BY-SA 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-I-02",
+    "letter": "I",
+    "image": "images/I-02.jpg",
+    "question": "Which natural wonder is this?",
+    "answer": "Iguazu Falls",
+    "funFact": "On seeing it, Eleanor Roosevelt is said to have exclaimed 'Poor Niagara!' The falls stretch about 2.7 km along the Argentina-Brazil border.",
+    "credit": "Tomfriedel, CC BY 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-I-03",
+    "letter": "I",
+    "image": "images/I-03.jpg",
+    "question": "Which famous Nigerian sculpture is this?",
+    "answer": "Ife Head",
+    "funFact": "Cast by Yoruba artists around the 14th century, Ife heads were so lifelike that some early European scholars refused to believe Africans had made them.",
+    "credit": "sailko, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-I-04",
+    "letter": "I",
+    "image": "images/I-04.jpg",
+    "question": "Who painted this?",
+    "answer": "Ilya Repin",
+    "funFact": "It shows Cossacks writing an insulting reply to the Ottoman sultan. Tsar Alexander III bought it for 35,000 roubles, then a record for a Russian painting.",
+    "credit": "Ilya Repin, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-I-05",
+    "letter": "I",
+    "image": "images/I-05.jpg",
+    "question": "Who is this?",
+    "answer": "Isambard Kingdom Brunel",
+    "funFact": "This 1857 photo shows him by the launching chains of his Great Eastern, then the biggest ship ever built. He also engineered the Great Western Railway.",
+    "credit": "Robert Howlett (1831–1858), Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-I-06",
+    "letter": "I",
+    "image": "images/I-06.jpg",
+    "question": "Which city is this?",
+    "answer": "Isfahan",
+    "funFact": "Its Naqsh-e Jahan Square, laid out around 1600, is one of the largest city squares in the world and once doubled as a polo ground.",
+    "credit": "احمد جمالی مقدم, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "J-01",
     "letter": "J",
     "question": "Which Nigerian state has Dutse as its capital?",
@@ -3984,6 +4578,72 @@
     "answer": "Jomo Kenyatta",
     "funFact": "He studied anthropology at the LSE under Bronisław Malinowski and published a study of the Kikuyu, 'Facing Mount Kenya', in 1938.",
     "category": "Africa",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-J-01",
+    "letter": "J",
+    "image": "images/J-01.jpg",
+    "question": "Who painted this?",
+    "answer": "Johannes Vermeer",
+    "funFact": "Only about 35 paintings by Vermeer survive. For blues like her apron he used costly ultramarine, ground from lapis lazuli.",
+    "credit": "Johannes Vermeer, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-J-02",
+    "letter": "J",
+    "image": "images/J-02.jpg",
+    "question": "Which animal is this?",
+    "answer": "Japanese macaque",
+    "funFact": "These 'snow monkeys' live farther north than any other non-human primate, and some bathe in hot springs to keep warm in winter.",
+    "credit": "Rocktendo & Adam Gman, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-J-03",
+    "letter": "J",
+    "image": "images/J-03.jpg",
+    "question": "Which Moroccan square is this?",
+    "answer": "Jemaa el-Fnaa",
+    "funFact": "Marrakesh's main square fills each evening with storytellers, musicians and food stalls. It inspired UNESCO's list of intangible heritage.",
+    "credit": "Boris Macek, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-J-04",
+    "letter": "J",
+    "image": "images/J-04.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Jantar Mantar",
+    "funFact": "Built in the 1720s and 1730s for Maharaja Jai Singh II, its giant stone sundial, about 27 m tall, can tell the local time to within about two seconds.",
+    "credit": "Knowledge Seeker, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-J-05",
+    "letter": "J",
+    "image": "images/J-05.jpg",
+    "question": "Who is this?",
+    "answer": "José Rizal",
+    "funFact": "The Philippines' national hero wrote the novel Noli Me Tángere. His execution by the Spanish in 1896 helped ignite the Philippine Revolution.",
+    "credit": "unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-J-06",
+    "letter": "J",
+    "image": "images/J-06.jpg",
+    "question": "Which city is this?",
+    "answer": "Jodhpur",
+    "funFact": "Seen from Mehrangarh Fort, many houses in the old town are painted indigo blue, earning it the nickname 'the Blue City'.",
+    "credit": "Dinesh Valke from Thane, India, CC BY-SA 2.0, Wikimedia Commons",
+    "category": "Picture",
     "difficulty": "tricky"
   },
   {
@@ -4392,6 +5052,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-K-01",
+    "letter": "K",
+    "image": "images/K-01.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Kinkaku-ji",
+    "funFact": "The Golden Pavilion's upper floors are covered in gold leaf. Today's building dates from 1955: a young monk burned down the original in 1950.",
+    "credit": "Nacaru, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-K-02",
+    "letter": "K",
+    "image": "images/K-02.jpg",
+    "question": "Which animal is this?",
+    "answer": "Komodo dragon",
+    "funFact": "The world's largest lizard, reaching about 3 m. Females can lay fertile eggs without any male, a feat called parthenogenesis.",
+    "credit": "James Jolokia, CC BY 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-K-03",
+    "letter": "K",
+    "image": "images/K-03.jpg",
+    "question": "Who is this?",
+    "answer": "Karl Marx",
+    "funFact": "He spent most of his later life in London, writing in the British Museum reading room, and is buried in Highgate Cemetery.",
+    "credit": "John Jabez Edwin Mayall (1813–1901), Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-K-04",
+    "letter": "K",
+    "image": "images/K-04.jpg",
+    "question": "Who painted this?",
+    "answer": "Kazimir Malevich",
+    "funFact": "First shown in 1915, hung high across a corner where Russian homes placed icons. X-rays have found coloured shapes painted underneath it.",
+    "credit": "Kazimir Malevich, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-K-05",
+    "letter": "K",
+    "image": "images/K-05.jpg",
+    "question": "Which city is this?",
+    "answer": "Kotor",
+    "funFact": "This Montenegrin town sits at the far end of a fjord-like bay. Its fortress walls zigzag about 4.5 km up the mountain behind it.",
+    "credit": "Ggia, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-K-06",
+    "letter": "K",
+    "image": "images/K-06.jpg",
+    "question": "Which ancient Egyptian temple complex is this?",
+    "answer": "Karnak",
+    "funFact": "Its Great Hypostyle Hall holds 134 giant stone columns; the 12 in the central aisle are about 21 m tall.",
+    "credit": "Jorge Láscar from Melbourne, Australia, CC BY 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "L-01",
     "letter": "L",
     "question": "In which city do the Rivers Niger and Benue meet?",
@@ -4785,6 +5511,72 @@
     "answer": "Lagbaja",
     "funFact": "The mask is meant to stand for the faceless, voiceless ordinary Nigerian, rather than to hide who he is.",
     "category": "Afrobeats",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-L-01",
+    "letter": "L",
+    "image": "images/L-01.jpg",
+    "question": "Which Ethiopian town's church is this?",
+    "answer": "Lalibela",
+    "funFact": "Bete Giyorgis is one of 11 churches carved down into solid rock around the 12th and 13th centuries. Its flat roof is a cross at ground level.",
+    "credit": "Bernard Gagnon, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-L-02",
+    "letter": "L",
+    "image": "images/L-02.jpg",
+    "question": "Who painted this?",
+    "answer": "Leonardo da Vinci",
+    "funFact": "The only Leonardo painting in the Americas, at the National Gallery of Art in Washington. The sitter, Ginevra de' Benci, was a 16-year-old Florentine.",
+    "credit": "Leonardo da Vinci, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-L-03",
+    "letter": "L",
+    "image": "images/L-03.jpg",
+    "question": "Who is this?",
+    "answer": "Louis Pasteur",
+    "funFact": "In 1885 he gave the first rabies vaccine to nine-year-old Joseph Meister, who later became a caretaker at the Pasteur Institute.",
+    "credit": "Paul Nadar (1856–1939), Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-L-04",
+    "letter": "L",
+    "image": "images/L-04.jpg",
+    "question": "Which animal is this?",
+    "answer": "Leafy seadragon",
+    "funFact": "A relative of the seahorse, camouflaged as drifting seaweed. As in seahorses, the male carries the eggs, under his tail.",
+    "credit": "James Rosindell, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-L-05",
+    "letter": "L",
+    "image": "images/L-05.jpg",
+    "question": "Who is this?",
+    "answer": "Lord Byron",
+    "funFact": "He had himself painted in Albanian dress after his travels in the Balkans. He died in 1824 while helping the Greeks fight for independence.",
+    "credit": "Thomas Phillips, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-L-06",
+    "letter": "L",
+    "image": "images/L-06.jpg",
+    "question": "Which city is this?",
+    "answer": "Luang Prabang",
+    "funFact": "Laos's old royal capital, where hundreds of saffron-robed monks walk the streets at dawn every morning collecting alms.",
+    "credit": "松岡明芳, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
     "difficulty": "tricky"
   },
   {
@@ -5193,6 +5985,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-M-01",
+    "letter": "M",
+    "image": "images/M-01.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Mont-Saint-Michel",
+    "funFact": "The tides around it are among the strongest in Europe, with a range of up to about 14 m, so at high tide the abbey island can be cut off.",
+    "credit": "Amaustan, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-M-02",
+    "letter": "M",
+    "image": "images/M-02.jpg",
+    "question": "Which bird is this?",
+    "answer": "Mandarin duck",
+    "funFact": "In China and Korea, pairs of mandarin ducks symbolise a faithful marriage and are a traditional wedding gift.",
+    "credit": "Francis C. Franklin, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-M-03",
+    "letter": "M",
+    "image": "images/M-03.jpg",
+    "question": "Who is this?",
+    "answer": "Marie Curie",
+    "funFact": "The first person to win two Nobel Prizes, in physics and chemistry. Her notebooks are still so radioactive that they are kept in lead-lined boxes.",
+    "credit": "Henri Manuel (1874–1947), Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-M-04",
+    "letter": "M",
+    "image": "images/M-04.jpg",
+    "question": "Who painted this?",
+    "answer": "Michelangelo",
+    "funFact": "The Doni Tondo is the only finished panel painting by Michelangelo known to survive. Its carved frame was probably designed by him too.",
+    "credit": "Michelangelo, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-M-05",
+    "letter": "M",
+    "image": "images/M-05.jpg",
+    "question": "Which city is this?",
+    "answer": "Matera",
+    "funFact": "Its ancient cave dwellings, the Sassi, were evacuated in the 1950s as a 'national disgrace'. Restored, Matera became a European Capital of Culture in 2019.",
+    "credit": "Bönisch, CC BY-SA 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-M-06",
+    "letter": "M",
+    "image": "images/M-06.jpg",
+    "question": "Which ancient Sudanese site is this?",
+    "answer": "Meroë",
+    "funFact": "Sudan has more pyramids than Egypt. Many at Meroë lost their tops in the 1830s to an Italian treasure hunter, Giuseppe Ferlini.",
+    "credit": "Ron Van Oers, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "N-01",
     "letter": "N",
     "question": "What is the capital of Kenya?",
@@ -5598,6 +6456,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-N-01",
+    "letter": "N",
+    "image": "images/N-01.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Neuschwanstein Castle",
+    "funFact": "Ludwig II, who built it, lived there only about 172 days; it opened to the public just seven weeks after his mysterious death in 1886.",
+    "credit": "Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-N-02",
+    "letter": "N",
+    "image": "images/N-02.jpg",
+    "question": "Which Tanzanian natural wonder is this?",
+    "answer": "Ngorongoro Crater",
+    "funFact": "The world's largest intact, unflooded volcanic caldera: about 20 km across and 600 m deep, and home to roughly 25,000 large animals.",
+    "credit": "Grahampurse, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-N-03",
+    "letter": "N",
+    "image": "images/N-03.jpg",
+    "question": "Who is this?",
+    "answer": "Nikola Tesla",
+    "funFact": "Tesla spoke several languages and claimed a near-photographic memory; the SI unit of magnetic flux density, the tesla, is named after him.",
+    "credit": "The Nikola Tesla Museum, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-N-04",
+    "letter": "N",
+    "image": "images/N-04.jpg",
+    "question": "Who painted this?",
+    "answer": "Nicolas Poussin",
+    "funFact": "This is The Death of Germanicus (1627). Poussin, though French, spent almost his whole career in Rome, and the canvas became a model for deathbed scenes for two centuries.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-N-05",
+    "letter": "N",
+    "image": "images/N-05.jpg",
+    "question": "Which Australian animal is this?",
+    "answer": "Numbat",
+    "funFact": "The numbat eats almost nothing but termites, up to 20,000 a day, and unlike most marsupials it is active by day.",
+    "credit": "JJ Harrison, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-N-06",
+    "letter": "N",
+    "image": "images/N-06.jpg",
+    "question": "Which Turkish mountain-top sanctuary is this?",
+    "answer": "Nemrut Dağı",
+    "funFact": "These giant stone heads fell from statues that King Antiochus I of Commagene set up around his own burial mound in the 1st century BC.",
+    "credit": "Urszula Ka, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "O-01",
     "letter": "O",
     "question": "Which Nigerian state is nicknamed the Gateway State?",
@@ -5994,6 +6918,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-O-01",
+    "letter": "O",
+    "image": "images/O-01.jpg",
+    "question": "Which Greek village is this?",
+    "answer": "Oia",
+    "funFact": "Oia's whitewashed houses sit on the rim of a caldera left by the Minoan eruption around 1600 BC, one of the largest volcanic blasts in human history.",
+    "credit": "Skigo Wedding Stories, CC BY 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-O-02",
+    "letter": "O",
+    "image": "images/O-02.jpg",
+    "question": "Name this painting",
+    "answer": "Ophelia",
+    "funFact": "Painted by John Everett Millais. His model, Elizabeth Siddal, posed for hours in a bath of water and fell seriously ill after the lamps warming it went out.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-O-03",
+    "letter": "O",
+    "image": "images/O-03.jpg",
+    "question": "Which Nigerian landmark is this?",
+    "answer": "Olumo Rock",
+    "funFact": "In the 1830s the Egba people sheltered in its caves during the Yoruba wars, and the city of Abeokuta, 'under the rock', grew up around it.",
+    "credit": "Adedayo Adesilola, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-O-04",
+    "letter": "O",
+    "image": "images/O-04.jpg",
+    "question": "Who is this? (a Native American leader)",
+    "answer": "Osceola",
+    "funFact": "The Seminole leader was seized under a flag of truce in 1837; George Catlin painted him at Fort Moultrie in January 1838, days before he died there.",
+    "credit": "George Catlin, CC BY 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-O-05",
+    "letter": "O",
+    "image": "images/O-05.jpg",
+    "question": "Which cave-dwelling animal is this?",
+    "answer": "Olm",
+    "funFact": "This blind European cave salamander is thought to live over 100 years, and one in a lab went eight years without eating.",
+    "credit": "Arne Hodalič (1955–), CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-O-06",
+    "letter": "O",
+    "image": "images/O-06.jpg",
+    "question": "Which Inca site is this?",
+    "answer": "Ollantaytambo",
+    "funFact": "In 1537 the Inca ruler Manco Inca defeated a Spanish force here, partly by flooding the plain below these terraces.",
+    "credit": "AgainErick, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "P-01",
     "letter": "P",
     "question": "Which antibiotic did Alexander Fleming discover in 1928?",
@@ -6360,6 +7350,72 @@
     "answer": "Pidgin",
     "funFact": "In 2017 the BBC launched a news service in it, run from Lagos.",
     "category": "Nigeria",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-P-01",
+    "letter": "P",
+    "image": "images/P-01.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Potala Palace",
+    "funFact": "Home of the Dalai Lamas until 1959, the palace on Lhasa's Red Hill has more than 1,000 rooms and stands about 3,700 m above sea level.",
+    "credit": "René Heise, CC0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-P-02",
+    "letter": "P",
+    "image": "images/P-02.jpg",
+    "question": "Who is this? (a Russian ruler)",
+    "answer": "Peter the Great",
+    "funFact": "Peter stood about 2 m tall and toured western Europe incognito in 1697, even working as a carpenter in a Dutch shipyard.",
+    "credit": "Royal Collection Trust, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-P-03",
+    "letter": "P",
+    "image": "images/P-03.jpg",
+    "question": "Which animal is this?",
+    "answer": "Proboscis monkey",
+    "funFact": "Only males grow the huge nose, which may amplify their honking calls; these Bornean monkeys are also strong swimmers with partly webbed feet.",
+    "credit": "David Dennis, CC BY-SA 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-P-04",
+    "letter": "P",
+    "image": "images/P-04.jpg",
+    "question": "Who painted this?",
+    "answer": "Paolo Veronese",
+    "funFact": "The Wedding at Cana is the largest painting in the Louvre, nearly 10 m wide, and hangs in the same room as the Mona Lisa, facing it.",
+    "credit": "Unknown photographer, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-P-05",
+    "letter": "P",
+    "image": "images/P-05.jpg",
+    "question": "Which Egyptian temple complex is this?",
+    "answer": "Philae",
+    "funFact": "When the Aswan High Dam threatened to drown it, the temple was cut into about 40,000 blocks and rebuilt on nearby Agilkia Island in the 1970s.",
+    "credit": "PtitBen at English Wikipedia, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-P-06",
+    "letter": "P",
+    "image": "images/P-06.jpg",
+    "question": "Which Maya city is this?",
+    "answer": "Palenque",
+    "funFact": "In 1952 archaeologists found King Pakal's hidden tomb deep inside this Temple of the Inscriptions; he was buried wearing a jade mask.",
+    "credit": "Antony Stanley from Gloucester, UK, CC BY-SA 2.0, Wikimedia Commons",
+    "category": "Picture",
     "difficulty": "tricky"
   },
   {
@@ -6759,6 +7815,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-Q-01",
+    "letter": "Q",
+    "image": "images/Q-01.jpg",
+    "question": "Which bird is this?",
+    "answer": "Quetzal",
+    "funFact": "Sacred to the Maya and Aztecs, the resplendent quetzal gives its name to Guatemala's currency; the male's tail streamers can be about 65 cm long.",
+    "credit": "Supreet Sahoo, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-Q-02",
+    "letter": "Q",
+    "image": "images/Q-02.jpg",
+    "question": "Which town is this?",
+    "answer": "Queenstown",
+    "funFact": "This New Zealand lakeside town is home to the world's first commercial bungee jump, opened at the Kawarau Gorge Bridge in 1988.",
+    "credit": "Donaldytong, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-Q-03",
+    "letter": "Q",
+    "image": "images/Q-03.jpg",
+    "question": "Who is this?",
+    "answer": "Queen Victoria",
+    "funFact": "Her nine children married into royal houses across Europe, earning her the nickname 'the grandmother of Europe'.",
+    "credit": "Alexander Bassano (1829–1913), Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-Q-04",
+    "letter": "Q",
+    "image": "images/Q-04.jpg",
+    "question": "Who is this? (a Qing ruler)",
+    "answer": "Qianlong Emperor",
+    "funFact": "He abdicated in 1796 so as not to out-reign his grandfather Kangxi's 61 years, yet kept real power until his death in 1799.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-Q-05",
+    "letter": "Q",
+    "image": "images/Q-05.jpg",
+    "question": "Who painted this?",
+    "answer": "Quentin Matsys",
+    "funFact": "This is The Moneylender and His Wife (1514); the small convex mirror on the table is a nod to Jan van Eyck's Arnolfini Portrait.",
+    "credit": "Quentin Matsys, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-Q-06",
+    "letter": "Q",
+    "image": "images/Q-06.jpg",
+    "question": "Which southern African plant is this?",
+    "answer": "Quiver tree",
+    "funFact": "San hunters hollowed out its soft branches to make quivers for their arrows, which gave this Namibian aloe its name.",
+    "credit": "Bjørn Christian Tørrissen, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "R-01",
     "letter": "R",
     "question": "Which capital city completely surrounds Vatican City?",
@@ -7143,6 +8265,72 @@
     "answer": "Rwenzori",
     "funFact": "Its highest point, Margherita Peak, at 5,109 metres, is the third-highest summit in Africa.",
     "category": "Africa",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-R-01",
+    "letter": "R",
+    "image": "images/R-01.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Rila Monastery",
+    "funFact": "Founded in the 10th century by the hermit Saint Ivan of Rila, it is Bulgaria's largest Orthodox monastery and a UNESCO site since 1983.",
+    "credit": "Raggatt2000, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-R-02",
+    "letter": "R",
+    "image": "images/R-02.jpg",
+    "question": "Who painted this?",
+    "answer": "Raphael",
+    "funFact": "In The School of Athens, Plato is thought to be modelled on Leonardo da Vinci, and Raphael painted himself peeking out near the right edge.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-R-03",
+    "letter": "R",
+    "image": "images/R-03.jpg",
+    "question": "Who is this?",
+    "answer": "Rabindranath Tagore",
+    "funFact": "In 1913 he became the first non-European to win the Nobel Prize in Literature, and he wrote the national anthems of both India and Bangladesh.",
+    "credit": "Georges Chevalier, CC BY 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-R-04",
+    "letter": "R",
+    "image": "images/R-04.jpg",
+    "question": "Which city is this?",
+    "answer": "Reykjavík",
+    "funFact": "The world's northernmost capital of a sovereign state; most of its homes are heated by geothermal water piped from underground.",
+    "credit": "allen watkin from London, UK, CC BY-SA 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-R-05",
+    "letter": "R",
+    "image": "images/R-05.jpg",
+    "question": "Which plant is this?",
+    "answer": "Rafflesia",
+    "funFact": "Rafflesia arnoldii has the largest single flower on Earth, up to about 1 m across, and it smells of rotting meat to attract carrion flies.",
+    "credit": "LukeTriton, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-R-06",
+    "letter": "R",
+    "image": "images/R-06.jpg",
+    "question": "Which Egyptian temple is this?",
+    "answer": "Ramesseum",
+    "funFact": "This mortuary temple of Ramesses II held the colossal statue whose fallen ruins inspired Shelley's poem 'Ozymandias'.",
+    "credit": "Marc Ryckaert, CC BY 3.0, Wikimedia Commons",
+    "category": "Picture",
     "difficulty": "tricky"
   },
   {
@@ -7542,6 +8730,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-S-01",
+    "letter": "S",
+    "image": "images/S-01.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Shwedagon Pagoda",
+    "funFact": "Myanmar's holiest stupa is plated with gold, and its tip is studded with thousands of gems, crowned by a 76-carat diamond.",
+    "credit": "Bjørn Christian Tørrissen, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-S-02",
+    "letter": "S",
+    "image": "images/S-02.jpg",
+    "question": "Who is this?",
+    "answer": "Simón Bolívar",
+    "funFact": "Bolivia is named after him; he led the fight that freed six present-day nations from Spanish rule.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-S-03",
+    "letter": "S",
+    "image": "images/S-03.jpg",
+    "question": "Which bird is this?",
+    "answer": "Shoebill",
+    "funFact": "This East African swamp bird stands up to 1.5 m tall, can wait motionless for hours to ambush lungfish, and clatters its huge bill like a machine gun.",
+    "credit": "Bob Owen, CC BY 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-S-04",
+    "letter": "S",
+    "image": "images/S-04.jpg",
+    "question": "Who painted this?",
+    "answer": "Simone Martini",
+    "funFact": "Painted in 1333 for Siena Cathedral; the angel's greeting is tooled into the gold, running from his mouth towards Mary.",
+    "credit": "Gleb Simonov, CC0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-S-05",
+    "letter": "S",
+    "image": "images/S-05.jpg",
+    "question": "Which city is this?",
+    "answer": "Samarkand",
+    "funFact": "The Registan's three madrasas, built between the 15th and 17th centuries, stand at the heart of the Silk Road city that Timur made his capital.",
+    "credit": "Alastair Rae, CC BY-SA 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-S-06",
+    "letter": "S",
+    "image": "images/S-06.jpg",
+    "question": "Which animal is this?",
+    "answer": "Saiga",
+    "funFact": "The saiga's bulbous, trunk-like nose filters out dust in summer and warms freezing air in winter on the Central Asian steppe.",
+    "credit": "Andrey Giljov, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "T-01",
     "letter": "T",
     "question": "Which Nigerian state contains Chappal Waddi, the country's highest point?",
@@ -7935,6 +9189,72 @@
     "answer": "Tony Allen",
     "funFact": "Fela said that without him there would be no Afrobeat, and Brian Eno called him 'perhaps the greatest drummer who has ever lived'.",
     "category": "Afrobeats",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-T-01",
+    "letter": "T",
+    "image": "images/T-01.jpg",
+    "question": "Which city is this?",
+    "answer": "Tallinn",
+    "funFact": "Its Old Town is one of Europe's best-preserved medieval centres, and in 2005 Estonia became the first country to allow online voting nationwide.",
+    "credit": "Sander Valdre, CC BY 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-T-02",
+    "letter": "T",
+    "image": "images/T-02.jpg",
+    "question": "Which animal is this?",
+    "answer": "Tarsier",
+    "funFact": "Each of a tarsier's eyes is about as big as its brain, and it can turn its head almost 180 degrees in each direction.",
+    "credit": "Magalhães, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-T-03",
+    "letter": "T",
+    "image": "images/T-03.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Table Mountain",
+    "funFact": "The cloud that often drapes its flat top is called the 'tablecloth', and it is the only land feature to give its name to a constellation, Mensa.",
+    "credit": "Danie van der Merwe from Cape Town, South Africa, CC BY 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-T-04",
+    "letter": "T",
+    "image": "images/T-04.jpg",
+    "question": "Which ancient city is this?",
+    "answer": "Tikal",
+    "funFact": "This Maya city in Guatemala's jungle appeared as the rebel base on Yavin 4 in the original Star Wars (1977).",
+    "credit": "Mike Vondran; derivative work: MrPanyGoff, CC BY 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-T-05",
+    "letter": "T",
+    "image": "images/T-05.jpg",
+    "question": "Who painted this?",
+    "answer": "Tintoretto",
+    "funFact": "Painted in 1592-94 for San Giorgio Maggiore in Venice, this Last Supper sets the table on a steep diagonal, unlike Leonardo's calm, frontal version.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-T-06",
+    "letter": "T",
+    "image": "images/T-06.jpg",
+    "question": "Who is this?",
+    "answer": "Toussaint Louverture",
+    "funFact": "Born into slavery, he led the Haitian Revolution; seized by Napoleon's forces, he died in a French mountain prison, Fort de Joux, in 1803.",
+    "credit": "Alexandre-François-Louis, comte de Girardin, Public domain, Wikimedia Commons",
+    "category": "Picture",
     "difficulty": "tricky"
   },
   {
@@ -8334,6 +9654,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-U-01",
+    "letter": "U",
+    "image": "images/U-01.jpg",
+    "question": "Which natural wonder is this?",
+    "answer": "Uyuni salt flat",
+    "funFact": "The world's largest salt flat, over 10,000 km², is so flat it is used to calibrate satellite altimeters, and it sits on a vast lithium reserve.",
+    "credit": "Christopher Crouzet, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-U-02",
+    "letter": "U",
+    "image": "images/U-02.jpg",
+    "question": "Who is this?",
+    "answer": "Ulysses S. Grant",
+    "funFact": "He was born Hiram Ulysses Grant; the 'S' came from a congressman's mistake on his West Point nomination, and he kept it.",
+    "credit": "Brady-Handy Photograph Collection, Library of Congress, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-U-03",
+    "letter": "U",
+    "image": "images/U-03.jpg",
+    "question": "Which Indian city is this?",
+    "answer": "Udaipur",
+    "funFact": "Known as the 'City of Lakes', Udaipur's Lake Palace on Lake Pichola was a location for the James Bond film Octopussy (1983).",
+    "credit": "Geri from Biel/Bienne, Schweiz, CC BY-SA 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-U-04",
+    "letter": "U",
+    "image": "images/U-04.jpg",
+    "question": "Who painted this?",
+    "answer": "Uccello",
+    "funFact": "Paolo Uccello was so obsessed with perspective that, Vasari says, he would stay up all night and tell his wife what a sweet thing perspective was.",
+    "credit": "Paolo Uccello, photographed by Hayden Soloviev, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-U-05",
+    "letter": "U",
+    "image": "images/U-05.jpg",
+    "question": "Which Amazon monkey is this?",
+    "answer": "Uakari",
+    "funFact": "The bald uakari's bright red face signals good health; a pale face can mean malaria, so females favour the reddest males.",
+    "credit": "Evgenia Kononova, upload on en:wiki by user Ipaat on en.wikipedia, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-U-06",
+    "letter": "U",
+    "image": "images/U-06.jpg",
+    "question": "Which ancient Egyptian monument is this?",
+    "answer": "Unfinished obelisk",
+    "funFact": "Finished, this Aswan obelisk would have stood about 42 m tall and weighed over 1,000 tonnes, but it cracked and was left lying in the quarry.",
+    "credit": "Diego Delso (1974–), CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "V-01",
     "letter": "V",
     "question": "Which is the hottest planet in the solar system?",
@@ -8730,6 +10116,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-V-01",
+    "letter": "V",
+    "image": "images/V-01.jpg",
+    "question": "Who painted this?",
+    "answer": "Vasily Kandinsky",
+    "funFact": "Kandinsky had synaesthesia and 'heard' colours; he made more than 30 studies for Composition VII (1913), one of his most complex works.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-V-02",
+    "letter": "V",
+    "image": "images/V-02.jpg",
+    "question": "Who is this?",
+    "answer": "Vlad the Impaler",
+    "funFact": "His name Dracula, 'son of the dragon', came from his father's Order of the Dragon; Bram Stoker borrowed it for his vampire.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-V-03",
+    "letter": "V",
+    "image": "images/V-03.jpg",
+    "question": "Which Indian city is this?",
+    "answer": "Varanasi",
+    "funFact": "One of the world's oldest continuously inhabited cities, it has over 80 ghats on the Ganges, and Hindus believe dying here brings liberation.",
+    "credit": "Marcin Białek, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-V-04",
+    "letter": "V",
+    "image": "images/V-04.jpg",
+    "question": "Which cave monastery is this?",
+    "answer": "Vardzia",
+    "funFact": "Queen Tamar of Georgia had this cave city carved into a cliff in the 12th century; an earthquake in 1283 sheared away much of its outer face.",
+    "credit": "Alexkom000, CC BY 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-V-05",
+    "letter": "V",
+    "image": "images/V-05.jpg",
+    "question": "Which plant is this?",
+    "answer": "Victoria amazonica",
+    "funFact": "Its floating leaves can grow over 2.5 m across, and their ribbed undersides inspired Joseph Paxton's design for the Crystal Palace.",
+    "credit": "frank wouters, CC BY 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-V-06",
+    "letter": "V",
+    "image": "images/V-06.jpg",
+    "question": "Which Roman ruins are these? (North Africa)",
+    "answer": "Volubilis",
+    "funFact": "Sultan Moulay Ismail had marble from this Roman city in Morocco carried off to build his palaces at Meknes.",
+    "credit": "Subhros, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "W-01",
     "letter": "W",
     "question": "Which unit of power is named after a Scottish engineer?",
@@ -9117,6 +10569,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-W-01",
+    "letter": "W",
+    "image": "images/W-01.jpg",
+    "question": "Which landmark is this?",
+    "answer": "Wat Arun",
+    "funFact": "Bangkok's 'Temple of Dawn' is studded with pieces of Chinese porcelain, much of it said to come from ships' ballast.",
+    "credit": "Mastertongapollo, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-W-02",
+    "letter": "W",
+    "image": "images/W-02.jpg",
+    "question": "Who is this?",
+    "answer": "Wilhelm II",
+    "funFact": "The last German emperor was a grandson of Queen Victoria; after abdicating in 1918 he lived in exile in the Netherlands until his death in 1941.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-W-03",
+    "letter": "W",
+    "image": "images/W-03.jpg",
+    "question": "Which Caribbean city is this?",
+    "answer": "Willemstad",
+    "funFact": "Legend says a 19th-century governor banned white façades because the glare gave him headaches, which is why Curaçao's capital is so colourful.",
+    "credit": "Coolcaesar, CC BY 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-W-04",
+    "letter": "W",
+    "image": "images/W-04.jpg",
+    "question": "Who made this?",
+    "answer": "William Blake",
+    "funFact": "The Ancient of Days was a favourite of Blake's; he was said to be colouring a copy of it in the days before his death in 1827.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-W-05",
+    "letter": "W",
+    "image": "images/W-05.jpg",
+    "question": "Which desert plant is this?",
+    "answer": "Welwitschia",
+    "funFact": "This Namib Desert plant grows only two leaves in its whole life, which can last well over 1,000 years.",
+    "credit": "Amada44, CC BY 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-W-06",
+    "letter": "W",
+    "image": "images/W-06.jpg",
+    "question": "Which European attraction is this?",
+    "answer": "Wieliczka Salt Mine",
+    "funFact": "Mined from the 13th century until 2007, this Polish mine has chapels where even the chandeliers and altars are carved from rock salt.",
+    "credit": "C messier, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "X-01",
     "letter": "X",
     "question": "Which Spanish midfielder, a Barcelona legend, later coached the club from 2021 to 2024?",
@@ -9483,6 +11001,72 @@
     "answer": "Xala",
     "funFact": "Its title is the Wolof word for that curse, and Sembène, a former Marseille dockworker, is often called the father of African cinema.",
     "category": "Africa",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-X-01",
+    "letter": "X",
+    "image": "images/X-01.jpg",
+    "question": "Which place is this? (Mexico)",
+    "answer": "Xochimilco",
+    "funFact": "These canals are the last remnant of the Aztecs' chinampas, or 'floating gardens', and the only wild home of the axolotl.",
+    "credit": "ProtoplasmaKid, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-X-02",
+    "letter": "X",
+    "image": "images/X-02.jpg",
+    "question": "Who painted this?",
+    "answer": "Xu Beihong",
+    "funFact": "He studied in Paris and blended Western anatomy with Chinese ink; his galloping horses became symbols of China's spirit during the war with Japan.",
+    "credit": "Xu Beihong (1895–1953), Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-X-03",
+    "letter": "X",
+    "image": "images/X-03.jpg",
+    "question": "Who is this? (a Chinese monk)",
+    "answer": "Xuanzang",
+    "funFact": "This 7th-century monk walked to India and back for Buddhist scriptures; his journey inspired the novel Journey to the West.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-X-04",
+    "letter": "X",
+    "image": "images/X-04.jpg",
+    "question": "Which ancient site is this? (Turkey)",
+    "answer": "Xanthos",
+    "funFact": "The capital of ancient Lycia: its people chose mass suicide rather than surrender, to the Persians around 540 BC and again to Brutus in 42 BC.",
+    "credit": "Dosseman, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-X-05",
+    "letter": "X",
+    "image": "images/X-05.jpg",
+    "question": "Which African frog genus is this?",
+    "answer": "Xenopus",
+    "funFact": "From the 1940s these frogs served as pregnancy tests: a female injected with a pregnant woman's urine laid eggs within about a day.",
+    "credit": "Brian Gratwicke, CC BY 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-X-06",
+    "letter": "X",
+    "image": "images/X-06.jpg",
+    "question": "Which Mexican archaeological site is this?",
+    "answer": "Xochicalco",
+    "funFact": "Its Temple of the Feathered Serpent is carved with Quetzalcoatl; the hilltop city flourished around AD 650-900, after Teotihuacan's fall.",
+    "credit": "Giovani V, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
     "difficulty": "tricky"
   },
   {
@@ -9882,6 +11466,72 @@
     "difficulty": "tricky"
   },
   {
+    "id": "PIC-Y-01",
+    "letter": "Y",
+    "image": "images/Y-01.jpg",
+    "question": "Which valley is this?",
+    "answer": "Yosemite",
+    "funFact": "Carved by glaciers and guarded by El Capitan and Half Dome, the valley was protected by Lincoln in 1864, an early step towards national parks.",
+    "credit": "Diliff, CC BY-SA 3.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-Y-02",
+    "letter": "Y",
+    "image": "images/Y-02.jpg",
+    "question": "Which cathedral is this?",
+    "answer": "York Minster",
+    "funFact": "One of the largest Gothic cathedrals in northern Europe, it holds the Great East Window, the largest expanse of medieval stained glass in Britain.",
+    "credit": "Amkazi, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-Y-03",
+    "letter": "Y",
+    "image": "images/Y-03.jpg",
+    "question": "Which Iranian city is this?",
+    "answer": "Yazd",
+    "funFact": "This mud-brick desert city is cooled by windcatchers, and by tradition a Zoroastrian sacred fire has burned there since AD 470.",
+    "credit": "Andrehmarouti, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-Y-04",
+    "letter": "Y",
+    "image": "images/Y-04.jpg",
+    "question": "Who is this? (a Ming ruler)",
+    "answer": "Yongle Emperor",
+    "funFact": "The third Ming emperor moved the capital to Beijing, built the Forbidden City and sent Zheng He's treasure fleets across the Indian Ocean.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-Y-05",
+    "letter": "Y",
+    "image": "images/Y-05.jpg",
+    "question": "Which Nigerian national park is this?",
+    "answer": "Yankari",
+    "funFact": "Wikki Warm Spring, in Bauchi State, stays at about 31 °C all year round; the park also holds one of West Africa's largest elephant populations.",
+    "credit": "BatureTaraba, CC BY 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-Y-06",
+    "letter": "Y",
+    "image": "images/Y-06.jpg",
+    "question": "Which bird is this?",
+    "answer": "Yellow-eyed penguin",
+    "funFact": "Called hoiho in Māori, it is one of the world's rarest penguins and appears on New Zealand's $5 note.",
+    "credit": "Christian Mehlführer, CC BY 2.5, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
     "id": "Z-01",
     "letter": "Z",
     "question": "Which country did Kenneth Kaunda lead to independence in 1964?",
@@ -10275,6 +11925,72 @@
     "answer": "Zinjanthropus",
     "funFact": "Potassium-argon dating put it at about 1.75 million years old, far older than expected, transforming ideas about human ancestry.",
     "category": "Africa",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-Z-01",
+    "letter": "Z",
+    "image": "images/Z-01.jpg",
+    "question": "Which Nigerian landmark is this?",
+    "answer": "Zuma Rock",
+    "funFact": "This huge granite monolith near Abuja appears on the 100-naira note, and many people see a human face in its streaks.",
+    "credit": "Jeff Attaway, CC BY 2.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-Z-02",
+    "letter": "Z",
+    "image": "images/Z-02.jpg",
+    "question": "Which natural wonder is this?",
+    "answer": "Zhangjiajie",
+    "funFact": "Its sandstone pillars, some over 200 m tall, inspired the floating Hallelujah Mountains in the film Avatar; one was renamed in the film's honour.",
+    "credit": "chensiyuan, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-Z-03",
+    "letter": "Z",
+    "image": "images/Z-03.jpg",
+    "question": "Which animal is this?",
+    "answer": "Zebu",
+    "funFact": "Humped zebu cattle cope with heat and ticks far better than European breeds, and they make up most of the cattle in India and Brazil.",
+    "credit": "A. J. T. Johnsingh, WWF-India and NCF, CC BY-SA 4.0, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "medium"
+  },
+  {
+    "id": "PIC-Z-04",
+    "letter": "Z",
+    "image": "images/Z-04.jpg",
+    "question": "Who painted this?",
+    "answer": "Zurbarán",
+    "funFact": "Francisco de Zurbarán painted this bound lamb, Agnus Dei, in the 1630s; his stark lighting earned him the nickname 'the Spanish Caravaggio'.",
+    "credit": "Unknown author, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-Z-05",
+    "letter": "Z",
+    "image": "images/Z-05.jpg",
+    "question": "Which ancient Chinese landmark is this?",
+    "answer": "Zhaozhou Bridge",
+    "funFact": "Built around AD 605 under the Sui dynasty, it is the world's oldest standing open-spandrel stone arch bridge.",
+    "credit": "English Wikipedia user Zhao 1974, Public domain, Wikimedia Commons",
+    "category": "Picture",
+    "difficulty": "tricky"
+  },
+  {
+    "id": "PIC-Z-06",
+    "letter": "Z",
+    "image": "images/Z-06.jpg",
+    "question": "Which palace is this?",
+    "answer": "Zwinger",
+    "funFact": "This Baroque palace was built for Augustus the Strong in Dresden; nearly destroyed in the 1945 bombing, it was painstakingly rebuilt.",
+    "credit": "Stephan Czuratis, CC BY-SA 2.5, Wikimedia Commons",
+    "category": "Picture",
     "difficulty": "tricky"
   }
 ]

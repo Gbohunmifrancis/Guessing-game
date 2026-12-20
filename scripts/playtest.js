@@ -189,6 +189,7 @@ async function run(viewport, label) {
       check(box.h >= box.vh * 0.2, `photo ${i + 1} is big on screen (${Math.round(box.h)}px of ${box.vh})`);
       if (label === "desktop" && !shotPhoto) {
         shotPhoto = true;
+        await page.waitForTimeout(1500); // let the entrance animation and confetti settle
         await shot(page, `${label}-6-photo`);
       }
     }

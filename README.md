@@ -24,9 +24,9 @@ Keyboard shortcuts for the host:
 
 ### Photo rounds
 
-In about one round in six, a real photograph fills the screen: a landmark, a painting, a historical figure, an animal, a city or a flag. The room names what it shows, and the answer still starts with the game's letter. After the reveal, a line credits the photographer and the licence. You can switch photo rounds off on the setup screen.
+In about one round in six, a real photograph fills the screen: a landmark, a painting, a historical figure, an animal, a city or a natural wonder. The room names what it shows, and the answer still starts with the game's letter. After the reveal, a line credits the photographer and the licence. You can switch photo rounds off on the setup screen.
 
-The photos are freely licensed images from Wikimedia Commons, saved in `images/` so the game works offline. `images/CREDITS.md` lists every photo with its author, licence and source page.
+The 156 photos (six per letter) are freely licensed images from Wikimedia Commons, saved in `images/` so the game works offline. `images/CREDITS.md` lists every photo with its author, licence and source page.
 
 ## The question bank
 
@@ -44,7 +44,7 @@ Questions live in `data/questions-*.js`, `data/global-*.js` and `data/hard-*.js`
 ["T", "Mathematics", "What name is given to a situation in a game where no player can do better by changing only their own strategy?", "Nash equilibrium", "..."]
 ```
 
-Photo rounds live in `data/photos.js`, which `scripts/build-photos.py` writes from manifests of Commons files. Firecrawl reads each file's Commons page, and `scripts/commons-meta.py` takes the licence and author from it. The script then downloads the images one at a time.
+Photo rounds live in `data/photos.js`, which `scripts/build-photos.py` writes from manifests of Commons files. Firecrawl reads each file's Commons page, and `scripts/commons-meta.py` takes the licence and author from it. Wikimedia often refuses direct downloads from cloud machines, so the images come from Firecrawl screenshots of Commons' full-screen viewer: `scripts/crop-screenshot.py <job export.json>` cuts the photo out of each screenshot (dropping the viewer's caption bar, which can name the answer) and saves it as `images/<letter>-<nn>.jpg`. Then `scripts/build-photos.py write <manifests>` writes `data/photos.js` and `images/CREDITS.md`. Its `download` command fetches the images directly instead, where Wikimedia allows it.
 
 After editing, run the checker:
 
